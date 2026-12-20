@@ -1,0 +1,28 @@
+{
+  "repository": "prometheus-rigetti-quantum-chemistry",
+  "generated_utc": "2026-12-20T17:52:00Z",
+  "file_count": 21,
+  "files": {
+    ".gitattributes": "b03bf1c11c57b7875b5180518c6b6e984da02f3b4d0e08de65b715c62a44c0e2",
+    "assets/fig0_rigetti_chemistry_spend_and_accuracy.png": "340338a99c1e700d89471411df0e2b1952e6efe4620f950e780af509f01bb4d5",
+    "assets/fig1_per_molecule_rigetti_chemistry.png": "f2b05af0d8fcff0da460d72f592480909349ec4d9fd0ea852824058927f4193a",
+    "data/ALL_9_RIGETTI_CHEMISTRY_TASKS_LEDGER.csv": "fe7efc8eadbf24d05a6b8e2311a80647d0092bdd33f23ba42496634c2c93a798",
+    "data/ALL_9_RIGETTI_CHEMISTRY_TASKS_LEDGER.json": "28854d35adbe98e73a309ffa19971c2eb4eeed8dd922ef47f971d8245f6ac1cb",
+    "data/LOGICAL_CHEMISTRY_SUITE.json": "66d60c2f1f707fb52b5805736429b428fb4166e372f12babb96e6f4abce191ed",
+    "data/streams/2b932f8e-d914-4553-ba7c-ef1825651763.json.gz": "80d094bfc9adb64b13388486c011314cfc80031e29da1658949a411fcff6e173",
+    "data/streams/3a526c38-76a3-4cce-be34-213334c8696e.json.gz": "c874345363f4b09eceaab8fa12a4239bddd223faa99f938af094028c5bde364a",
+    "data/streams/4d4e3849-982b-482a-9899-f693f487f8f7.json.gz": "74a8b79130d9439b8dca9ce5d7329f9ac048434de424b52c348c7eeb90467d84",
+    "data/streams/594ac883-5ddf-43e5-b247-c7fd24cfded0.json.gz": "9df19303354a03a1f7588d23c70dba5771bbadbbea725492d1b150b1ed8bb543",
+    "data/streams/5b257377-f5bc-4e43-8c38-64454ec3744e.json.gz": "bb237b8998ed426f2525000415ee95a4238f6b0469fd1db868c836fc364c0fee",
+    "data/streams/5f47d721-1380-4c4e-b5ef-64576f59fb72.json.gz": "c591b18c4c8d3e0398d1cd240178696a37fc4c3549e68e335337c2a83320eb8b",
+    "data/streams/76f9dbf9-3b22-47e4-9c56-551659e79af2.json.gz": "904df623472e0e9a15e257275f7390c670a89c831dc2d479e14beef6c2fa1d7e",
+    "data/streams/79e70f1c-b237-4233-9eb1-fedbc8324fbc.json.gz": "43e91e55bc16a366d8e9cfbe631123c74ae5973787ea99229cffe1822b0de342",
+    "data/streams/9ab0b6ca-ad3e-46aa-84dd-3710c1393d3f.json.gz": "425399565afaa8b35b4b390357526ca0710f906a55b9f8a2379924f6130c48cc",
+    "data/streams/calibrated_molecule_energies.json.gz": "a5b09c16449834466dc780aa323f3d9414eb4fe5a98dfc31fbfa5e07ae26e859",
+    "DETAILED_TECHNICAL_REPORT.md": "a9934e753c5f31b2f5a1c65cad8cec54ea9fb5465d174647931e9995e70a9e02",
+    "LICENSE": "88ab7ea4c75903c8248bc2768e3f8ae449a6b48987a5d871cd41895f83a480ae",
+    "PUBLIC_DISCLOSURE.md": "7726278bcbe0c615d67a756ae17081459c0fff792808ee2fc6dabb7fac7f8464",
+    "README.md": "09256a2a61ba038fc6cb5a039656c78dda6279d85b621fc55864c63ce8e3c0f9",
+    "scripts/verify_rigetti_quantum_chemistry.py": "a1e688be93314b89559c3d3367a1af0d0f3191aa4750644c612957fea9aaff73"
+  }
+}

@@ -1,0 +1,1595 @@
+{
+  "schema_version": "1.0.0",
+  "description": "33 unrouted logical OpenQASM 2.0 QWC Pauli-clique circuits and 5 exact STO-3G molecular Hamiltonian models evaluated on 108Q AWS Braket Rigetti Cepheus-1-108Q.",
+  "logical_circuits": [
+    {
+      "circuit_index": 0,
+      "label": "H2_0.74A \u00b7 Z-Diagonal (ZZZZ)",
+      "qasm_sha256": "f7e0d884f05d32e5b9fc27e04245c24292474a492677fcf8890e1117e739b400",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_0.74A \u00b7 Z-Diagonal (ZZZZ)\nqreg q[4];\ncreg c[4];\nry(-0.225566) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 1,
+      "label": "H2_0.74A \u00b7 QWC Basis #2 (YYYY)",
+      "qasm_sha256": "138adf72ff8023549181451eeed4a0419f745f9f232bfec5b83b8ff2cfe30b4c",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_0.74A \u00b7 QWC Basis #2 (YYYY)\nqreg q[4];\ncreg c[4];\nry(-0.225566) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 2,
+      "label": "H2_0.74A \u00b7 QWC Basis #3 (XXYY)",
+      "qasm_sha256": "0cf3dca95b2cf059b1153b2a1bc1e9e6863a45cb1c099bcf8e9e75e873ca0b75",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_0.74A \u00b7 QWC Basis #3 (XXYY)\nqreg q[4];\ncreg c[4];\nry(-0.225566) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nh q[2];\nh q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 3,
+      "label": "H2_0.74A \u00b7 QWC Basis #4 (YYXX)",
+      "qasm_sha256": "2813709756cb13ab6012a79df82c3b841e22aa7756aed894b775101bc8f840b6",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_0.74A \u00b7 QWC Basis #4 (YYXX)\nqreg q[4];\ncreg c[4];\nry(-0.225566) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nh q[0];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 4,
+      "label": "H2_0.74A \u00b7 QWC Basis #5 (XXXX)",
+      "qasm_sha256": "37ffbfaadb6377aa70540c70cc707530354ce6050a46a55afc6212bedf0da662",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_0.74A \u00b7 QWC Basis #5 (XXXX)\nqreg q[4];\ncreg c[4];\nry(-0.225566) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nh q[0];\nh q[1];\nh q[2];\nh q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 5,
+      "label": "H2_1.50A \u00b7 Z-Diagonal (ZZZZ)",
+      "qasm_sha256": "2e65857929b491d949869cbd54de02985dfe00e1741afcd7d804195abfddab38",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_1.50A \u00b7 Z-Diagonal (ZZZZ)\nqreg q[4];\ncreg c[4];\nry(-0.726691) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 6,
+      "label": "H2_1.50A \u00b7 QWC Basis #2 (YYYY)",
+      "qasm_sha256": "2173cb529e12520b5daaef54b9b5f893635e920852fa3e5a953d12bdf787146b",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_1.50A \u00b7 QWC Basis #2 (YYYY)\nqreg q[4];\ncreg c[4];\nry(-0.726691) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 7,
+      "label": "H2_1.50A \u00b7 QWC Basis #3 (XXYY)",
+      "qasm_sha256": "b80801599180a5ac2a392538ea2d56c6bbdfb27000f963a98b8e193736c7e0ad",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_1.50A \u00b7 QWC Basis #3 (XXYY)\nqreg q[4];\ncreg c[4];\nry(-0.726691) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nh q[2];\nh q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 8,
+      "label": "H2_1.50A \u00b7 QWC Basis #4 (YYXX)",
+      "qasm_sha256": "3deaeec9a381f08cc9669146017946d7ac46baab4a8cb585c3438947dd7d6ba5",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_1.50A \u00b7 QWC Basis #4 (YYXX)\nqreg q[4];\ncreg c[4];\nry(-0.726691) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nh q[0];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 9,
+      "label": "H2_1.50A \u00b7 QWC Basis #5 (XXXX)",
+      "qasm_sha256": "d3c4dc2428d6a373475e84e176589a8c95f2bff755b5db386d489bc728cae41a",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H2_1.50A \u00b7 QWC Basis #5 (XXXX)\nqreg q[4];\ncreg c[4];\nry(-0.726691) q[1];\ncx q[1],q[0];\nx q[0];\ncx q[0],q[2];\ncx q[1],q[3];\nh q[0];\nh q[1];\nh q[2];\nh q[3];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];"
+    },
+    {
+      "circuit_index": 10,
+      "label": "LiH_1.595A \u00b7 Z-Diagonal (ZZZZZZ)",
+      "qasm_sha256": "10807d6278e18ccc7076c1ef800d83f3f52580ef659227f0225d10f39516284c",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 Z-Diagonal (ZZZZZZ)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 11,
+      "label": "LiH_1.595A \u00b7 QWC Basis #2 (ZZZYZY)",
+      "qasm_sha256": "1034bb21a433957e64fd776fb3afef17a5261fbef61322506bb540472ed3ebee",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #2 (ZZZYZY)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nsdg q[0];\nh q[0];\nsdg q[2];\nh q[2];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 12,
+      "label": "LiH_1.595A \u00b7 QWC Basis #3 (ZZZXZX)",
+      "qasm_sha256": "559320f308205309198b11d7f19bc246cf2e98ec9d7e25d2b01ba25b644a7e07",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #3 (ZZZXZX)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nh q[0];\nh q[2];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 13,
+      "label": "LiH_1.595A \u00b7 QWC Basis #4 (YZYZZZ)",
+      "qasm_sha256": "58414f885bb0c11f5df393dff414d94611c8e98d9e5d0a743ba5223ba846e530",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #4 (YZYZZZ)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nsdg q[3];\nh q[3];\nsdg q[5];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 14,
+      "label": "LiH_1.595A \u00b7 QWC Basis #5 (XZXZZZ)",
+      "qasm_sha256": "9f51f4d3cf7f5651e06cf20745a95f956e2ce34391d12259b4b5d433ea44e522",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #5 (XZXZZZ)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nh q[3];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 15,
+      "label": "LiH_1.595A \u00b7 QWC Basis #6 (YZYYZY)",
+      "qasm_sha256": "33eccddcec78556eb346fb455e4e088a81618a6f67ddd9378cd164c42b70ab53",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #6 (YZYYZY)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nsdg q[0];\nh q[0];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nsdg q[5];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 16,
+      "label": "LiH_1.595A \u00b7 QWC Basis #7 (XZXYZY)",
+      "qasm_sha256": "c1bda831dee24e6e02758c94ba12d222e08fec04d6b4e602240d07a8cddf11a5",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #7 (XZXYZY)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nsdg q[0];\nh q[0];\nsdg q[2];\nh q[2];\nh q[3];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 17,
+      "label": "LiH_1.595A \u00b7 QWC Basis #8 (YZYXZX)",
+      "qasm_sha256": "05151d2db631b343f306de4e5e17632124d200a966ebcaa85d8acc9783996788",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #8 (YZYXZX)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nh q[0];\nh q[2];\nsdg q[3];\nh q[3];\nsdg q[5];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 18,
+      "label": "LiH_1.595A \u00b7 QWC Basis #9 (XZXXZX)",
+      "qasm_sha256": "e963710036f060f7f95b19d3f423bc30eba9ebcbb5eabb04c3fb5b1a85438fd7",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #9 (XZXXZX)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nh q[0];\nh q[2];\nh q[3];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 19,
+      "label": "LiH_1.595A \u00b7 QWC Basis #10 (YYYYYY)",
+      "qasm_sha256": "ad53d8c5f6785271c993cc03ede49ec108b7b343a0e8d2b96727a5435299356b",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #10 (YYYYYY)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nsdg q[4];\nh q[4];\nsdg q[5];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 20,
+      "label": "LiH_1.595A \u00b7 QWC Basis #11 (XXXYYY)",
+      "qasm_sha256": "492d2eb4804364270a636d9cb35748150dd6a86f1c4fa859cbd24126232c648b",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #11 (XXXYYY)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nsdg q[2];\nh q[2];\nh q[3];\nh q[4];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 21,
+      "label": "LiH_1.595A \u00b7 QWC Basis #12 (YYYXXX)",
+      "qasm_sha256": "9a4f009c625007a3ab86c1e84ddd34d8f9981982193c53751152869033842839",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #12 (YYYXXX)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nh q[0];\nh q[1];\nh q[2];\nsdg q[3];\nh q[3];\nsdg q[4];\nh q[4];\nsdg q[5];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 22,
+      "label": "LiH_1.595A \u00b7 QWC Basis #13 (XXXXXX)",
+      "qasm_sha256": "96426467dbe748d857a13b6033c0413f7799e11432b6253cb382efdaa80ddff5",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: LiH_1.595A \u00b7 QWC Basis #13 (XXXXXX)\nqreg q[6];\ncreg c[6];\nrx(pi) q[0];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-0.0308535) q[0];\nry(-0.0308535) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(-0.115991) q[0];\nry(-0.115991) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[0],q[3];\ncx q[1],q[4];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(-5.e-07) q[0];\nry(-5.e-07) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[4];\ncx q[4],q[3];\nry(-5.e-07) q[3];\nry(-5.e-07) q[4];\ncx q[4],q[3];\nry(-pi/2) q[4];\ncx q[2],q[5];\nry(pi/2) q[2];\ncx q[2],q[0];\nry(0.000366) q[0];\nry(0.000366) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\nry(pi/2) q[5];\ncx q[5],q[3];\nry(0.000366) q[3];\nry(0.000366) q[5];\ncx q[5],q[3];\nry(-pi/2) q[5];\nh q[0];\nh q[1];\nh q[2];\nh q[3];\nh q[4];\nh q[5];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];"
+    },
+    {
+      "circuit_index": 23,
+      "label": "H4_1.00A \u00b7 Z-Diagonal (ZZZZZZZZ)",
+      "qasm_sha256": "120f6bda7941f0fd9ff7ee3aada73d32f12aa0a5a4a56b477b396597cceed6a9",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.00A \u00b7 Z-Diagonal (ZZZZZZZZ)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.1364005) q[1];\nry(-0.1364005) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.1365065) q[0];\nry(-0.1365065) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.0130525) q[0];\nry(-0.0130525) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.013765) q[1];\nry(-0.013765) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.786143) q[0];\nry(0.786143) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.786143) q[4];\nry(0.786143) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(-0.000118) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.008108) q[1];\nry(-0.008108) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.008108) q[5];\nry(-0.008108) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(0.000117) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.7859665) q[2];\nry(0.7859665) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.7859665) q[6];\nry(0.7859665) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(-0.000118) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(0.000117) q[7];\ncx q[3],q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 24,
+      "label": "H4_1.00A \u00b7 QWC Basis #2 (YYYYYYYY)",
+      "qasm_sha256": "7f752164eceffd196366f26a0deb48482ffff2e9fc490556715a778ffdac3c7c",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.00A \u00b7 QWC Basis #2 (YYYYYYYY)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.1364005) q[1];\nry(-0.1364005) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.1365065) q[0];\nry(-0.1365065) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.0130525) q[0];\nry(-0.0130525) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.013765) q[1];\nry(-0.013765) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.786143) q[0];\nry(0.786143) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.786143) q[4];\nry(0.786143) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(-0.000118) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.008108) q[1];\nry(-0.008108) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.008108) q[5];\nry(-0.008108) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(0.000117) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.7859665) q[2];\nry(0.7859665) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.7859665) q[6];\nry(0.7859665) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(-0.000118) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(0.000117) q[7];\ncx q[3],q[7];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nsdg q[4];\nh q[4];\nsdg q[5];\nh q[5];\nsdg q[6];\nh q[6];\nsdg q[7];\nh q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 25,
+      "label": "H4_1.00A \u00b7 QWC Basis #3 (XXXXYYYY)",
+      "qasm_sha256": "2671b69a84e4b4fc0da40ffd54344328292bd1493235271b486fd267697744c3",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.00A \u00b7 QWC Basis #3 (XXXXYYYY)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.1364005) q[1];\nry(-0.1364005) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.1365065) q[0];\nry(-0.1365065) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.0130525) q[0];\nry(-0.0130525) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.013765) q[1];\nry(-0.013765) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.786143) q[0];\nry(0.786143) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.786143) q[4];\nry(0.786143) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(-0.000118) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.008108) q[1];\nry(-0.008108) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.008108) q[5];\nry(-0.008108) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(0.000117) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.7859665) q[2];\nry(0.7859665) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.7859665) q[6];\nry(0.7859665) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(-0.000118) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(0.000117) q[7];\ncx q[3],q[7];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nh q[4];\nh q[5];\nh q[6];\nh q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 26,
+      "label": "H4_1.00A \u00b7 QWC Basis #4 (YYYYXXXX)",
+      "qasm_sha256": "ce0447a9102b82443e982709066f8e733111bc9696da629ca5eafee79c72b3b5",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.00A \u00b7 QWC Basis #4 (YYYYXXXX)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.1364005) q[1];\nry(-0.1364005) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.1365065) q[0];\nry(-0.1365065) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.0130525) q[0];\nry(-0.0130525) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.013765) q[1];\nry(-0.013765) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.786143) q[0];\nry(0.786143) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.786143) q[4];\nry(0.786143) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(-0.000118) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.008108) q[1];\nry(-0.008108) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.008108) q[5];\nry(-0.008108) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(0.000117) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.7859665) q[2];\nry(0.7859665) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.7859665) q[6];\nry(0.7859665) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(-0.000118) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(0.000117) q[7];\ncx q[3],q[7];\nh q[0];\nh q[1];\nh q[2];\nh q[3];\nsdg q[4];\nh q[4];\nsdg q[5];\nh q[5];\nsdg q[6];\nh q[6];\nsdg q[7];\nh q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 27,
+      "label": "H4_1.00A \u00b7 QWC Basis #5 (XXXXXXXX)",
+      "qasm_sha256": "33ef52b2ac56801b2e1fff0452e4cd27c7d3135784858e59b4873c25b8e67087",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.00A \u00b7 QWC Basis #5 (XXXXXXXX)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.1364005) q[1];\nry(-0.1364005) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.1365065) q[0];\nry(-0.1365065) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.0130525) q[0];\nry(-0.0130525) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.013765) q[1];\nry(-0.013765) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.786143) q[0];\nry(0.786143) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.786143) q[4];\nry(0.786143) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(-0.000118) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.008108) q[1];\nry(-0.008108) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.008108) q[5];\nry(-0.008108) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(0.000117) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.7859665) q[2];\nry(0.7859665) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.7859665) q[6];\nry(0.7859665) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(-0.000118) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(0.000117) q[7];\ncx q[3],q[7];\nh q[0];\nh q[1];\nh q[2];\nh q[3];\nh q[4];\nh q[5];\nh q[6];\nh q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 28,
+      "label": "H4_1.50A \u00b7 Z-Diagonal (ZZZZZZZZ)",
+      "qasm_sha256": "bbac7f4e11a4e9e61574939a52559494a05ca9bcce2e5bbb593ebe60c075996d",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.50A \u00b7 Z-Diagonal (ZZZZZZZZ)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.32066) q[1];\nry(-0.32066) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.3219975) q[0];\nry(-0.3219975) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.008968) q[0];\nry(-0.008968) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.0110595) q[1];\nry(-0.0110595) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.7869215) q[0];\nry(0.7869215) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.7869215) q[4];\nry(0.7869215) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(5.3e-05) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.025165) q[1];\nry(-0.025165) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.025165) q[5];\nry(-0.025165) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(-5.3e-05) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.788499) q[2];\nry(0.788499) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.788499) q[6];\nry(0.788499) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(5.3e-05) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(-5.3e-05) q[7];\ncx q[3],q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 29,
+      "label": "H4_1.50A \u00b7 QWC Basis #2 (YYYYYYYY)",
+      "qasm_sha256": "306743d6f35b78c5ca418c4d4cb18d92298e59764252bea238c681a22bcb86f9",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.50A \u00b7 QWC Basis #2 (YYYYYYYY)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.32066) q[1];\nry(-0.32066) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.3219975) q[0];\nry(-0.3219975) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.008968) q[0];\nry(-0.008968) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.0110595) q[1];\nry(-0.0110595) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.7869215) q[0];\nry(0.7869215) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.7869215) q[4];\nry(0.7869215) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(5.3e-05) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.025165) q[1];\nry(-0.025165) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.025165) q[5];\nry(-0.025165) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(-5.3e-05) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.788499) q[2];\nry(0.788499) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.788499) q[6];\nry(0.788499) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(5.3e-05) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(-5.3e-05) q[7];\ncx q[3],q[7];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nsdg q[4];\nh q[4];\nsdg q[5];\nh q[5];\nsdg q[6];\nh q[6];\nsdg q[7];\nh q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 30,
+      "label": "H4_1.50A \u00b7 QWC Basis #3 (XXXXYYYY)",
+      "qasm_sha256": "a32c1bd5d7db13753e120ad031709a962c0bcb152083af4389f3906addcf7a8e",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.50A \u00b7 QWC Basis #3 (XXXXYYYY)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.32066) q[1];\nry(-0.32066) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.3219975) q[0];\nry(-0.3219975) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.008968) q[0];\nry(-0.008968) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.0110595) q[1];\nry(-0.0110595) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.7869215) q[0];\nry(0.7869215) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.7869215) q[4];\nry(0.7869215) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(5.3e-05) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.025165) q[1];\nry(-0.025165) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.025165) q[5];\nry(-0.025165) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(-5.3e-05) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.788499) q[2];\nry(0.788499) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.788499) q[6];\nry(0.788499) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(5.3e-05) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(-5.3e-05) q[7];\ncx q[3],q[7];\nsdg q[0];\nh q[0];\nsdg q[1];\nh q[1];\nsdg q[2];\nh q[2];\nsdg q[3];\nh q[3];\nh q[4];\nh q[5];\nh q[6];\nh q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 31,
+      "label": "H4_1.50A \u00b7 QWC Basis #4 (YYYYXXXX)",
+      "qasm_sha256": "cb6004dfc335f3251cf62faf1f120c61432f09993011ec7501c2a31de77d30dc",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.50A \u00b7 QWC Basis #4 (YYYYXXXX)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.32066) q[1];\nry(-0.32066) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.3219975) q[0];\nry(-0.3219975) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.008968) q[0];\nry(-0.008968) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.0110595) q[1];\nry(-0.0110595) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.7869215) q[0];\nry(0.7869215) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.7869215) q[4];\nry(0.7869215) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(5.3e-05) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.025165) q[1];\nry(-0.025165) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.025165) q[5];\nry(-0.025165) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(-5.3e-05) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.788499) q[2];\nry(0.788499) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.788499) q[6];\nry(0.788499) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(5.3e-05) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(-5.3e-05) q[7];\ncx q[3],q[7];\nh q[0];\nh q[1];\nh q[2];\nh q[3];\nsdg q[4];\nh q[4];\nsdg q[5];\nh q[5];\nsdg q[6];\nh q[6];\nsdg q[7];\nh q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    },
+    {
+      "circuit_index": 32,
+      "label": "H4_1.50A \u00b7 QWC Basis #5 (XXXXXXXX)",
+      "qasm_sha256": "fae4be9f3d9f1aea34709a01f3c20b053882cc84724445f292958e3b4fb87922",
+      "openqasm2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\n// Prometheus Circuit: H4_1.50A \u00b7 QWC Basis #5 (XXXXXXXX)\nqreg q[8];\ncreg c[8];\nrx(pi) q[0];\nrx(pi) q[1];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.32066) q[1];\nry(-0.32066) q[2];\ncx q[2],q[1];\nry(pi/2) q[3];\ncx q[3],q[0];\nry(-0.3219975) q[0];\nry(-0.3219975) q[3];\ncx q[3],q[0];\ncx q[2],q[0];\nry(-0.008968) q[0];\nry(-0.008968) q[2];\ncx q[2],q[0];\nry(-pi/2) q[2];\ncx q[3],q[1];\nry(-0.0110595) q[1];\nry(-0.0110595) q[3];\ncx q[3],q[1];\nry(-pi/2) q[3];\ncx q[0],q[4];\ncx q[1],q[5];\nry(pi/2) q[1];\ncx q[1],q[0];\nry(0.7869215) q[0];\nry(0.7869215) q[1];\ncx q[1],q[0];\nry(-pi/2) q[1];\nry(pi/2) q[5];\ncx q[5],q[4];\nry(0.7869215) q[4];\nry(0.7869215) q[5];\ncx q[5],q[4];\ncx q[0],q[4];\nrz(5.3e-05) q[4];\ncx q[0],q[4];\nry(-pi/2) q[5];\ncx q[2],q[6];\nry(pi/2) q[2];\ncx q[2],q[1];\nry(-0.025165) q[1];\nry(-0.025165) q[2];\ncx q[2],q[1];\nry(-pi/2) q[2];\nry(pi/2) q[6];\ncx q[6],q[5];\nry(-0.025165) q[5];\nry(-0.025165) q[6];\ncx q[6],q[5];\ncx q[1],q[5];\nrz(-5.3e-05) q[5];\ncx q[1],q[5];\nry(-pi/2) q[6];\ncx q[3],q[7];\nry(pi/2) q[3];\ncx q[3],q[2];\nry(0.788499) q[2];\nry(0.788499) q[3];\ncx q[3],q[2];\nry(-pi/2) q[3];\nry(pi/2) q[7];\ncx q[7],q[6];\nry(0.788499) q[6];\nry(0.788499) q[7];\ncx q[7],q[6];\ncx q[2],q[6];\nrz(5.3e-05) q[6];\ncx q[2],q[6];\nry(-pi/2) q[7];\ncx q[3],q[7];\nrz(-5.3e-05) q[7];\ncx q[3],q[7];\nh q[0];\nh q[1];\nh q[2];\nh q[3];\nh q[4];\nh q[5];\nh q[6];\nh q[7];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];"
+    }
+  ],
+  "molecular_models": [
+    {
+      "molecule_id": "H2_0.74A",
+      "title": "H2 (0.74 A Equilibrium)",
+      "geometry": "R(H-H) = 0.74 A",
+      "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+      "active_spatial_orbitals": [
+        0,
+        1
+      ],
+      "num_qubits": 4,
+      "n_alpha": 1,
+      "n_beta": 1,
+      "identity_constant_ha": -0.0970662682,
+      "e_rhf_ha": -1.11675931,
+      "e_prep_full_ha": -1.13728383,
+      "e_ideal_measured_ha": -1.13728383,
+      "e_fci_ha": -1.13728383,
+      "unmeasured_tail_offset_ha": -0.0,
+      "is_full_hamiltonian": true,
+      "measured_qwc_groups": 5,
+      "total_qwc_groups": 5,
+      "target_accuracy_mha": 20.0,
+      "groups": [
+        {
+          "circuit_index": 0,
+          "basis": "ZZZZ",
+          "is_z_basis": true,
+          "terms": [
+            [
+              "ZIII",
+              -0.2234315369
+            ],
+            [
+              "IIZI",
+              -0.2234315369
+            ],
+            [
+              "ZIZI",
+              0.1744128761
+            ],
+            [
+              "IZII",
+              0.1714128264
+            ],
+            [
+              "IIIZ",
+              0.1714128264
+            ],
+            [
+              "IZIZ",
+              0.1686889817
+            ],
+            [
+              "ZIIZ",
+              0.1659278503
+            ],
+            [
+              "IZZI",
+              0.1659278503
+            ],
+            [
+              "IIZZ",
+              0.1206252348
+            ],
+            [
+              "ZZII",
+              0.1206252348
+            ]
+          ]
+        },
+        {
+          "circuit_index": 1,
+          "basis": "YYYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YYYY",
+              0.0453026155
+            ]
+          ]
+        },
+        {
+          "circuit_index": 2,
+          "basis": "XXYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XXYY",
+              0.0453026155
+            ]
+          ]
+        },
+        {
+          "circuit_index": 3,
+          "basis": "YYXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YYXX",
+              0.0453026155
+            ]
+          ]
+        },
+        {
+          "circuit_index": 4,
+          "basis": "XXXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XXXX",
+              0.0453026155
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "molecule_id": "H2_1.50A",
+      "title": "H2 (1.50 A Stretched)",
+      "geometry": "R(H-H) = 1.50 A",
+      "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+      "active_spatial_orbitals": [
+        0,
+        1
+      ],
+      "num_qubits": 4,
+      "n_alpha": 1,
+      "n_beta": 1,
+      "identity_constant_ha": -0.4917857773,
+      "e_rhf_ha": -0.91087355,
+      "e_prep_full_ha": -0.99814935,
+      "e_ideal_measured_ha": -0.99814935,
+      "e_fci_ha": -0.99814935,
+      "unmeasured_tail_offset_ha": -0.0,
+      "is_full_hamiltonian": true,
+      "measured_qwc_groups": 5,
+      "total_qwc_groups": 5,
+      "target_accuracy_mha": 20.0,
+      "groups": [
+        {
+          "circuit_index": 5,
+          "basis": "ZZZZ",
+          "is_z_basis": true,
+          "terms": [
+            [
+              "ZIZI",
+              0.1458551903
+            ],
+            [
+              "ZIIZ",
+              0.1399210389
+            ],
+            [
+              "IZZI",
+              0.1399210389
+            ],
+            [
+              "IZIZ",
+              0.1381758458
+            ],
+            [
+              "IIIZ",
+              0.0934564967
+            ],
+            [
+              "IZII",
+              0.0934564967
+            ],
+            [
+              "IIZZ",
+              0.0825370549
+            ],
+            [
+              "ZZII",
+              0.0825370549
+            ],
+            [
+              "IIZI",
+              -0.0356448162
+            ],
+            [
+              "ZIII",
+              -0.0356448162
+            ]
+          ]
+        },
+        {
+          "circuit_index": 6,
+          "basis": "YYYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YYYY",
+              0.057383984
+            ]
+          ]
+        },
+        {
+          "circuit_index": 7,
+          "basis": "XXYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XXYY",
+              0.057383984
+            ]
+          ]
+        },
+        {
+          "circuit_index": 8,
+          "basis": "YYXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YYXX",
+              0.057383984
+            ]
+          ]
+        },
+        {
+          "circuit_index": 9,
+          "basis": "XXXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XXXX",
+              0.057383984
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "molecule_id": "LiH_1.595A",
+      "title": "LiH (1.595 A Frozen-Core)",
+      "geometry": "R(Li-H) = 1.595 A (Frozen Li 1s MO [0])",
+      "basis_and_mapping": "STO-3G CAS(2e,3o) MOs [1,4,5] -> 6Q Untapered Jordan-Wigner",
+      "active_spatial_orbitals": [
+        1,
+        4,
+        5
+      ],
+      "num_qubits": 6,
+      "n_alpha": 1,
+      "n_beta": 1,
+      "identity_constant_ha": -6.9421085792,
+      "e_rhf_ha": -7.86202386,
+      "e_prep_full_ha": -7.87718536,
+      "e_ideal_measured_ha": -7.87718536,
+      "e_fci_ha": -7.87718536,
+      "unmeasured_tail_offset_ha": 0.0,
+      "is_full_hamiltonian": true,
+      "measured_qwc_groups": 13,
+      "total_qwc_groups": 13,
+      "target_accuracy_mha": 25.0,
+      "groups": [
+        {
+          "circuit_index": 10,
+          "basis": "ZZZZZZ",
+          "is_z_basis": true,
+          "terms": [
+            [
+              "ZIIIII",
+              -0.3211562247
+            ],
+            [
+              "IIIZII",
+              -0.3211562247
+            ],
+            [
+              "IZIIII",
+              -0.1600278301
+            ],
+            [
+              "IIIIZI",
+              -0.1600278301
+            ],
+            [
+              "IIZIIZ",
+              0.1219144591
+            ],
+            [
+              "ZIIIIZ",
+              0.1135104912
+            ],
+            [
+              "IIZZII",
+              0.1135104912
+            ],
+            [
+              "ZIIZII",
+              0.1134896295
+            ],
+            [
+              "IIIZIZ",
+              0.0825424085
+            ],
+            [
+              "ZIZIII",
+              0.0825424085
+            ],
+            [
+              "IZIIZI",
+              0.0782363778
+            ],
+            [
+              "IZIIIZ",
+              0.0676045403
+            ],
+            [
+              "IIZIZI",
+              0.0676045403
+            ],
+            [
+              "ZIIIZI",
+              0.0670485619
+            ],
+            [
+              "IZIZII",
+              0.0670485619
+            ],
+            [
+              "IIIZZI",
+              0.0621201968
+            ],
+            [
+              "ZZIIII",
+              0.0621201968
+            ],
+            [
+              "IIIIZZ",
+              0.0617420114
+            ],
+            [
+              "IZZIII",
+              0.0617420114
+            ],
+            [
+              "IIIIIZ",
+              -0.0606368738
+            ],
+            [
+              "IIZIII",
+              -0.0606368738
+            ]
+          ]
+        },
+        {
+          "circuit_index": 11,
+          "basis": "ZZZYZY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "ZIIYZY",
+              -0.0336321843
+            ],
+            [
+              "IIZYZY",
+              -0.0317630716
+            ],
+            [
+              "IZIYZY",
+              0.0040092252
+            ],
+            [
+              "IIIYZY",
+              -0.0012556389
+            ],
+            [
+              "IIIYIY",
+              -0.0008844736
+            ]
+          ]
+        },
+        {
+          "circuit_index": 12,
+          "basis": "ZZZXZX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "ZIIXZX",
+              -0.0336321843
+            ],
+            [
+              "IIZXZX",
+              -0.0317630716
+            ],
+            [
+              "IZIXZX",
+              0.0040092252
+            ],
+            [
+              "IIIXZX",
+              -0.0012556389
+            ],
+            [
+              "IIIXIX",
+              -0.0008844736
+            ]
+          ]
+        },
+        {
+          "circuit_index": 13,
+          "basis": "YZYZZZ",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YZYZII",
+              -0.0336321843
+            ],
+            [
+              "YZYIIZ",
+              -0.0317630716
+            ],
+            [
+              "YZYIZI",
+              0.0040092252
+            ],
+            [
+              "YZYIII",
+              -0.0012556389
+            ],
+            [
+              "YIYIII",
+              -0.0008844736
+            ]
+          ]
+        },
+        {
+          "circuit_index": 14,
+          "basis": "XZXZZZ",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XZXZII",
+              -0.0336321843
+            ],
+            [
+              "XZXIIZ",
+              -0.0317630716
+            ],
+            [
+              "XZXIZI",
+              0.0040092252
+            ],
+            [
+              "XZXIII",
+              -0.0012556389
+            ],
+            [
+              "XIXIII",
+              -0.0008844736
+            ]
+          ]
+        },
+        {
+          "circuit_index": 15,
+          "basis": "YZYYZY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YZYYZY",
+              0.0309680827
+            ]
+          ]
+        },
+        {
+          "circuit_index": 16,
+          "basis": "XZXYZY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XZXYZY",
+              0.0309680827
+            ]
+          ]
+        },
+        {
+          "circuit_index": 17,
+          "basis": "YZYXZX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YZYXZX",
+              0.0309680827
+            ]
+          ]
+        },
+        {
+          "circuit_index": 18,
+          "basis": "XZXXZX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XZXXZX",
+              0.0309680827
+            ]
+          ]
+        },
+        {
+          "circuit_index": 19,
+          "basis": "YYYYYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "IYYIYY",
+              0.0058625288
+            ],
+            [
+              "YYIYYI",
+              0.0049283651
+            ],
+            [
+              "YYIIYY",
+              -0.0048936988
+            ],
+            [
+              "IYYYYI",
+              -0.0048936988
+            ]
+          ]
+        },
+        {
+          "circuit_index": 20,
+          "basis": "XXXYYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "IXXIYY",
+              0.0058625288
+            ],
+            [
+              "XXIYYI",
+              0.0049283651
+            ],
+            [
+              "XXIIYY",
+              -0.0048936988
+            ],
+            [
+              "IXXYYI",
+              -0.0048936988
+            ]
+          ]
+        },
+        {
+          "circuit_index": 21,
+          "basis": "YYYXXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "IYYIXX",
+              0.0058625288
+            ],
+            [
+              "YYIXXI",
+              0.0049283651
+            ],
+            [
+              "YYIIXX",
+              -0.0048936988
+            ],
+            [
+              "IYYXXI",
+              -0.0048936988
+            ]
+          ]
+        },
+        {
+          "circuit_index": 22,
+          "basis": "XXXXXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "IXXIXX",
+              0.0058625288
+            ],
+            [
+              "XXIXXI",
+              0.0049283651
+            ],
+            [
+              "XXIIXX",
+              -0.0048936988
+            ],
+            [
+              "IXXXXI",
+              -0.0048936988
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "molecule_id": "H4_1.00A",
+      "title": "Linear H4 (1.00 A Spacing)",
+      "geometry": "Linear H4, d(H-H) = 1.00 A",
+      "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/39 SI-QWC Groups)",
+      "active_spatial_orbitals": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "num_qubits": 8,
+      "n_alpha": 2,
+      "n_beta": 2,
+      "identity_constant_ha": -0.3314778135,
+      "e_rhf_ha": -2.09854594,
+      "e_prep_full_ha": -2.15098673,
+      "e_ideal_measured_ha": -2.06735759,
+      "e_fci_ha": -2.16638745,
+      "unmeasured_tail_offset_ha": -0.08362913,
+      "is_full_hamiltonian": false,
+      "measured_qwc_groups": 5,
+      "total_qwc_groups": 39,
+      "target_accuracy_mha": 65.0,
+      "groups": [
+        {
+          "circuit_index": 23,
+          "basis": "ZZZZZZZZ",
+          "is_z_basis": true,
+          "terms": [
+            [
+              "IIIIZIII",
+              -0.3346121396
+            ],
+            [
+              "ZIIIIIII",
+              -0.3346121396
+            ],
+            [
+              "IIIIIIIZ",
+              0.1813648557
+            ],
+            [
+              "IIIZIIII",
+              0.1813648557
+            ],
+            [
+              "ZIIIZIII",
+              0.1452615052
+            ],
+            [
+              "IIIZZIII",
+              0.1307380873
+            ],
+            [
+              "ZIIIIIIZ",
+              0.1307380873
+            ],
+            [
+              "IIIZIIIZ",
+              0.1243212406
+            ],
+            [
+              "ZIIIIZII",
+              0.1200545893
+            ],
+            [
+              "IZIIZIII",
+              0.1200545893
+            ],
+            [
+              "IZIIIZII",
+              0.1168514358
+            ],
+            [
+              "ZIIIIIZI",
+              0.1159863117
+            ],
+            [
+              "IIZIZIII",
+              0.1159863117
+            ],
+            [
+              "IIZIIIZI",
+              0.1134065405
+            ],
+            [
+              "IZIIIIZI",
+              0.1119410523
+            ],
+            [
+              "IIZIIZII",
+              0.1119410523
+            ],
+            [
+              "IZIIIIIZ",
+              0.1114985077
+            ],
+            [
+              "IIIZIZII",
+              0.1114985077
+            ],
+            [
+              "IIZIIIIZ",
+              0.1089830084
+            ],
+            [
+              "IIIZIIZI",
+              0.1089830084
+            ],
+            [
+              "IIIIZIIZ",
+              0.1064706991
+            ],
+            [
+              "ZIIZIIII",
+              0.1064706991
+            ],
+            [
+              "IIIIZIZI",
+              0.0898249924
+            ],
+            [
+              "ZIZIIIII",
+              0.0898249924
+            ],
+            [
+              "IIIIIIZI",
+              0.0879264561
+            ],
+            [
+              "IIZIIIII",
+              0.0879264561
+            ],
+            [
+              "IIIIIZIZ",
+              0.0845404922
+            ],
+            [
+              "IZIZIIII",
+              0.0845404922
+            ],
+            [
+              "IIIIZZII",
+              0.0794384916
+            ],
+            [
+              "ZZIIIIII",
+              0.0794384916
+            ],
+            [
+              "IIIIIZII",
+              -0.0790440966
+            ],
+            [
+              "IZIIIIII",
+              -0.0790440966
+            ],
+            [
+              "IIIIIZZI",
+              0.0776203416
+            ],
+            [
+              "IZZIIIII",
+              0.0776203416
+            ],
+            [
+              "IIIIIIZZ",
+              0.0696375201
+            ],
+            [
+              "IIZZIIII",
+              0.0696375201
+            ]
+          ]
+        },
+        {
+          "circuit_index": 24,
+          "basis": "YYYYYYYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YYIIYYII",
+              0.0406160977
+            ],
+            [
+              "IIYYIIYY",
+              0.0393454883
+            ],
+            [
+              "YYIIIIYY",
+              -0.0376583443
+            ],
+            [
+              "IIYYYYII",
+              -0.0376583443
+            ],
+            [
+              "IYYIIYYI",
+              0.0343207107
+            ],
+            [
+              "IIIIYIYI",
+              0.0255452417
+            ],
+            [
+              "YIYIIIII",
+              0.0255452417
+            ],
+            [
+              "YYIIIYYI",
+              0.0248416355
+            ],
+            [
+              "IYYIYYII",
+              0.0248416355
+            ],
+            [
+              "IYYIIIYY",
+              -0.0245002546
+            ],
+            [
+              "IIYYIYYI",
+              -0.0245002546
+            ],
+            [
+              "IIIIYYYY",
+              -0.024418228
+            ],
+            [
+              "YYYYIIII",
+              -0.024418228
+            ],
+            [
+              "IIIIIYIY",
+              -0.0220489538
+            ],
+            [
+              "IYIYIIII",
+              -0.0220489538
+            ]
+          ]
+        },
+        {
+          "circuit_index": 25,
+          "basis": "XXXXYYYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XXIIYYII",
+              0.0406160977
+            ],
+            [
+              "IIXXIIYY",
+              0.0393454883
+            ],
+            [
+              "XXIIIIYY",
+              -0.0376583443
+            ],
+            [
+              "IIXXYYII",
+              -0.0376583443
+            ],
+            [
+              "IXXIIYYI",
+              0.0343207107
+            ],
+            [
+              "XIXIIIII",
+              0.0255452417
+            ],
+            [
+              "XXIIIYYI",
+              0.0248416355
+            ],
+            [
+              "IXXIYYII",
+              0.0248416355
+            ],
+            [
+              "IXXIIIYY",
+              -0.0245002546
+            ],
+            [
+              "IIXXIYYI",
+              -0.0245002546
+            ],
+            [
+              "XXXXIIII",
+              -0.024418228
+            ],
+            [
+              "IXIXIIII",
+              -0.0220489538
+            ]
+          ]
+        },
+        {
+          "circuit_index": 26,
+          "basis": "YYYYXXXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YYIIXXII",
+              0.0406160977
+            ],
+            [
+              "IIYYIIXX",
+              0.0393454883
+            ],
+            [
+              "YYIIIIXX",
+              -0.0376583443
+            ],
+            [
+              "IIYYXXII",
+              -0.0376583443
+            ],
+            [
+              "IYYIIXXI",
+              0.0343207107
+            ],
+            [
+              "IIIIXIXI",
+              0.0255452417
+            ],
+            [
+              "YYIIIXXI",
+              0.0248416355
+            ],
+            [
+              "IYYIXXII",
+              0.0248416355
+            ],
+            [
+              "IYYIIIXX",
+              -0.0245002546
+            ],
+            [
+              "IIYYIXXI",
+              -0.0245002546
+            ],
+            [
+              "IIIIXXXX",
+              -0.024418228
+            ],
+            [
+              "IIIIIXIX",
+              -0.0220489538
+            ]
+          ]
+        },
+        {
+          "circuit_index": 27,
+          "basis": "XXXXXXXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XXIIXXII",
+              0.0406160977
+            ],
+            [
+              "IIXXIIXX",
+              0.0393454883
+            ],
+            [
+              "XXIIIIXX",
+              -0.0376583443
+            ],
+            [
+              "IIXXXXII",
+              -0.0376583443
+            ],
+            [
+              "IXXIIXXI",
+              0.0343207107
+            ],
+            [
+              "XXIIIXXI",
+              0.0248416355
+            ],
+            [
+              "IXXIXXII",
+              0.0248416355
+            ],
+            [
+              "IXXIIIXX",
+              -0.0245002546
+            ],
+            [
+              "IIXXIXXI",
+              -0.0245002546
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "molecule_id": "H4_1.50A",
+      "title": "Linear H4 (1.50 A Stretched)",
+      "geometry": "Linear H4, d(H-H) = 1.50 A",
+      "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/37 SI-QWC Groups)",
+      "active_spatial_orbitals": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "num_qubits": 8,
+      "n_alpha": 2,
+      "n_beta": 2,
+      "identity_constant_ha": -0.9209431017,
+      "e_rhf_ha": -1.82913741,
+      "e_prep_full_ha": -1.97484681,
+      "e_ideal_measured_ha": -1.7487312,
+      "e_fci_ha": -1.99615033,
+      "unmeasured_tail_offset_ha": -0.22611561,
+      "is_full_hamiltonian": false,
+      "measured_qwc_groups": 5,
+      "total_qwc_groups": 37,
+      "target_accuracy_mha": 65.0,
+      "groups": [
+        {
+          "circuit_index": 28,
+          "basis": "ZZZZZZZZ",
+          "is_z_basis": true,
+          "terms": [
+            [
+              "IIIZIIII",
+              0.1193399642
+            ],
+            [
+              "IIIIIIIZ",
+              0.1193399642
+            ],
+            [
+              "ZIIIZIII",
+              0.1128108231
+            ],
+            [
+              "ZIIIIIIZ",
+              0.1053362781
+            ],
+            [
+              "IIIZZIII",
+              0.1053362781
+            ],
+            [
+              "IIIZIIIZ",
+              0.1012590662
+            ],
+            [
+              "ZIIIIIII",
+              -0.1006239215
+            ],
+            [
+              "IIIIZIII",
+              -0.1006239215
+            ],
+            [
+              "IZIIIZII",
+              0.096907353
+            ],
+            [
+              "ZIIIIZII",
+              0.0962623253
+            ],
+            [
+              "IZIIZIII",
+              0.0962623253
+            ],
+            [
+              "ZIIIIIZI",
+              0.0942806106
+            ],
+            [
+              "IIZIZIII",
+              0.0942806106
+            ],
+            [
+              "IZIIIIZI",
+              0.094109971
+            ],
+            [
+              "IIZIIZII",
+              0.094109971
+            ],
+            [
+              "IIZIIIZI",
+              0.0940653212
+            ],
+            [
+              "IZIIIIIZ",
+              0.091144816
+            ],
+            [
+              "IIIZIZII",
+              0.091144816
+            ],
+            [
+              "IIZIIIIZ",
+              0.0899686127
+            ],
+            [
+              "IIIZIIZI",
+              0.0899686127
+            ],
+            [
+              "IIIIZIIZ",
+              0.0778459794
+            ],
+            [
+              "ZIIZIIII",
+              0.0778459794
+            ],
+            [
+              "IIZIIIII",
+              0.0712808038
+            ],
+            [
+              "IIIIIIZI",
+              0.0712808038
+            ],
+            [
+              "IIIIZIZI",
+              0.0648321916
+            ],
+            [
+              "ZIZIIIII",
+              0.0648321916
+            ],
+            [
+              "IIIIIZIZ",
+              0.0623658696
+            ],
+            [
+              "IZIZIIII",
+              0.0623658696
+            ],
+            [
+              "IIIIIZZI",
+              0.0589314101
+            ],
+            [
+              "IZZIIIII",
+              0.0589314101
+            ],
+            [
+              "IIIIZZII",
+              0.0539152122
+            ],
+            [
+              "ZZIIIIII",
+              0.0539152122
+            ],
+            [
+              "IIIIIIZZ",
+              0.0502229453
+            ],
+            [
+              "IIZZIIII",
+              0.0502229453
+            ],
+            [
+              "IIIIIZII",
+              -0.0068957166
+            ],
+            [
+              "IZIIIIII",
+              -0.0068957166
+            ]
+          ]
+        },
+        {
+          "circuit_index": 29,
+          "basis": "YYYYYYYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YYIIYYII",
+              0.042347113
+            ],
+            [
+              "IIYYYYII",
+              -0.0400049692
+            ],
+            [
+              "YYIIIIYY",
+              -0.0400049692
+            ],
+            [
+              "IIYYIIYY",
+              0.0397456674
+            ],
+            [
+              "IYYIIYYI",
+              0.0351785609
+            ],
+            [
+              "YYIIIYYI",
+              0.0217487771
+            ],
+            [
+              "IYYIYYII",
+              0.0217487771
+            ],
+            [
+              "IIYYIYYI",
+              -0.0208100495
+            ],
+            [
+              "IYYIIIYY",
+              -0.0208100495
+            ],
+            [
+              "IIIIYYYY",
+              -0.019986784
+            ],
+            [
+              "YYYYIIII",
+              -0.019986784
+            ],
+            [
+              "IIIIYIYI",
+              0.0184471368
+            ],
+            [
+              "YIYIIIII",
+              0.0184471368
+            ],
+            [
+              "IIIIIYIY",
+              -0.0167890046
+            ],
+            [
+              "IYIYIIII",
+              -0.0167890046
+            ]
+          ]
+        },
+        {
+          "circuit_index": 30,
+          "basis": "XXXXYYYY",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XXIIYYII",
+              0.042347113
+            ],
+            [
+              "IIXXYYII",
+              -0.0400049692
+            ],
+            [
+              "XXIIIIYY",
+              -0.0400049692
+            ],
+            [
+              "IIXXIIYY",
+              0.0397456674
+            ],
+            [
+              "IXXIIYYI",
+              0.0351785609
+            ],
+            [
+              "XXIIIYYI",
+              0.0217487771
+            ],
+            [
+              "IXXIYYII",
+              0.0217487771
+            ],
+            [
+              "IIXXIYYI",
+              -0.0208100495
+            ],
+            [
+              "IXXIIIYY",
+              -0.0208100495
+            ],
+            [
+              "XXXXIIII",
+              -0.019986784
+            ],
+            [
+              "XIXIIIII",
+              0.0184471368
+            ],
+            [
+              "IXIXIIII",
+              -0.0167890046
+            ]
+          ]
+        },
+        {
+          "circuit_index": 31,
+          "basis": "YYYYXXXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "YYIIXXII",
+              0.042347113
+            ],
+            [
+              "IIYYXXII",
+              -0.0400049692
+            ],
+            [
+              "YYIIIIXX",
+              -0.0400049692
+            ],
+            [
+              "IIYYIIXX",
+              0.0397456674
+            ],
+            [
+              "IYYIIXXI",
+              0.0351785609
+            ],
+            [
+              "YYIIIXXI",
+              0.0217487771
+            ],
+            [
+              "IYYIXXII",
+              0.0217487771
+            ],
+            [
+              "IIYYIXXI",
+              -0.0208100495
+            ],
+            [
+              "IYYIIIXX",
+              -0.0208100495
+            ],
+            [
+              "IIIIXXXX",
+              -0.019986784
+            ],
+            [
+              "IIIIXIXI",
+              0.0184471368
+            ],
+            [
+              "IIIIIXIX",
+              -0.0167890046
+            ]
+          ]
+        },
+        {
+          "circuit_index": 32,
+          "basis": "XXXXXXXX",
+          "is_z_basis": false,
+          "terms": [
+            [
+              "XXIIXXII",
+              0.042347113
+            ],
+            [
+              "IIXXXXII",
+              -0.0400049692
+            ],
+            [
+              "XXIIIIXX",
+              -0.0400049692
+            ],
+            [
+              "IIXXIIXX",
+              0.0397456674
+            ],
+            [
+              "IXXIIXXI",
+              0.0351785609
+            ],
+            [
+              "XXIIIXXI",
+              0.0217487771
+            ],
+            [
+              "IXXIXXII",
+              0.0217487771
+            ],
+            [
+              "IIXXIXXI",
+              -0.0208100495
+            ],
+            [
+              "IXXIIIXX",
+              -0.0208100495
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

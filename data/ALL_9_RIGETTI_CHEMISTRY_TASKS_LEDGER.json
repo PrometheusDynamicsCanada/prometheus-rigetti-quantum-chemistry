@@ -1,0 +1,2373 @@
+{
+  "schema_version": "1.0.0",
+  "campaign": "Prometheus_Rigetti_Cepheus_108Q_Molecular_Chemistry_v1",
+  "backend": "aws_rigetti_cepheus",
+  "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+  "operational_qubits": 95,
+  "started_utc": "2026-12-20T16:01:19.627081Z",
+  "completed_utc": "2026-12-20T16:10:57.087949Z",
+  "total_tasks": 9,
+  "total_physical_executables": 326,
+  "total_physical_shots": 119808,
+  "total_settled_promotional_usd": 53.6184,
+  "cash_billed_usd": 0.0,
+  "calibrated_energies_relpath": "data/streams/calibrated_molecule_energies.json.gz",
+  "calibrated_energies_sha256": "a5b09c16449834466dc780aa323f3d9414eb4fe5a98dfc31fbfa5e07ae26e859",
+  "records": [
+    {
+      "execution_order": 1,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/4d4e3849-982b-482a-9899-f693f487f8f7",
+      "task_role": "pre_execution_characterization_screen",
+      "description": "Pre-Execution 108Q Hardware Characterization Screen",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:01:24.301637Z",
+      "completed_utc": "2026-12-20T16:01:34.676693Z",
+      "wall_seconds": 5.7,
+      "physical_executables": 10,
+      "shots_per_executable": 512,
+      "physical_shots": 5120,
+      "settled_usd": 2.476,
+      "stream_archive_relpath": "data/streams/4d4e3849-982b-482a-9899-f693f487f8f7.json.gz",
+      "stream_archive_sha256": "74a8b79130d9439b8dca9ce5d7329f9ac048434de424b52c348c7eeb90467d84"
+    },
+    {
+      "execution_order": 2,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/5f47d721-1380-4c4e-b5ef-64576f59fb72",
+      "task_role": "qiskit_sabre_o3_unpacked_wave1",
+      "description": "Qiskit SABRE O3 Stock Unpacked - Wave 1",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:04:25.787040Z",
+      "completed_utc": "2026-12-20T16:04:41.481799Z",
+      "wall_seconds": 10.86,
+      "physical_executables": 33,
+      "shots_per_executable": 512,
+      "physical_shots": 16896,
+      "settled_usd": 7.4808,
+      "stream_archive_relpath": "data/streams/5f47d721-1380-4c4e-b5ef-64576f59fb72.json.gz",
+      "stream_archive_sha256": "c591b18c4c8d3e0398d1cd240178696a37fc4c3549e68e335337c2a83320eb8b"
+    },
+    {
+      "execution_order": 3,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/76f9dbf9-3b22-47e4-9c56-551659e79af2",
+      "task_role": "quantinuum_tket_unpacked_wave1",
+      "description": "Quantinuum TKET Stock Unpacked - Wave 1",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:05:09.706034Z",
+      "completed_utc": "2026-12-20T16:05:25.311705Z",
+      "wall_seconds": 10.88,
+      "physical_executables": 33,
+      "shots_per_executable": 512,
+      "physical_shots": 16896,
+      "settled_usd": 7.4808,
+      "stream_archive_relpath": "data/streams/76f9dbf9-3b22-47e4-9c56-551659e79af2.json.gz",
+      "stream_archive_sha256": "904df623472e0e9a15e257275f7390c670a89c831dc2d479e14beef6c2fa1d7e"
+    },
+    {
+      "execution_order": 4,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/3a526c38-76a3-4cce-be34-213334c8696e",
+      "task_role": "prometheus_expectation_unpacked_wave1",
+      "description": "Prometheus Expectation Unpacked - Wave 1",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:05:52.949191Z",
+      "completed_utc": "2026-12-20T16:06:10.961372Z",
+      "wall_seconds": 10.86,
+      "physical_executables": 66,
+      "shots_per_executable": 256,
+      "physical_shots": 16896,
+      "settled_usd": 7.4808,
+      "stream_archive_relpath": "data/streams/3a526c38-76a3-4cce-be34-213334c8696e.json.gz",
+      "stream_archive_sha256": "c874345363f4b09eceaab8fa12a4239bddd223faa99f938af094028c5bde364a"
+    },
+    {
+      "execution_order": 5,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/2b932f8e-d914-4553-ba7c-ef1825651763",
+      "task_role": "prometheus_multiplexed_halo_packed_wave1",
+      "description": "Prometheus Multiplexed Halo-Packed - Wave 1",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:07:01.218926Z",
+      "completed_utc": "2026-12-20T16:07:17.662492Z",
+      "wall_seconds": 10.92,
+      "physical_executables": 26,
+      "shots_per_executable": 256,
+      "physical_shots": 6656,
+      "settled_usd": 3.1288,
+      "stream_archive_relpath": "data/streams/2b932f8e-d914-4553-ba7c-ef1825651763.json.gz",
+      "stream_archive_sha256": "80d094bfc9adb64b13388486c011314cfc80031e29da1658949a411fcff6e173"
+    },
+    {
+      "execution_order": 6,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/5b257377-f5bc-4e43-8c38-64454ec3744e",
+      "task_role": "prometheus_multiplexed_halo_packed_wave2",
+      "description": "Prometheus Multiplexed Halo-Packed - Wave 2 (Mirror)",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:07:40.382910Z",
+      "completed_utc": "2026-12-20T16:07:56.368441Z",
+      "wall_seconds": 10.86,
+      "physical_executables": 26,
+      "shots_per_executable": 256,
+      "physical_shots": 6656,
+      "settled_usd": 3.1288,
+      "stream_archive_relpath": "data/streams/5b257377-f5bc-4e43-8c38-64454ec3744e.json.gz",
+      "stream_archive_sha256": "bb237b8998ed426f2525000415ee95a4238f6b0469fd1db868c836fc364c0fee"
+    },
+    {
+      "execution_order": 7,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/594ac883-5ddf-43e5-b247-c7fd24cfded0",
+      "task_role": "prometheus_expectation_unpacked_wave2",
+      "description": "Prometheus Expectation Unpacked - Wave 2 (Mirror)",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:08:19.301243Z",
+      "completed_utc": "2026-12-20T16:08:36.983546Z",
+      "wall_seconds": 10.91,
+      "physical_executables": 66,
+      "shots_per_executable": 256,
+      "physical_shots": 16896,
+      "settled_usd": 7.4808,
+      "stream_archive_relpath": "data/streams/594ac883-5ddf-43e5-b247-c7fd24cfded0.json.gz",
+      "stream_archive_sha256": "9df19303354a03a1f7588d23c70dba5771bbadbbea725492d1b150b1ed8bb543"
+    },
+    {
+      "execution_order": 8,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/79e70f1c-b237-4233-9eb1-fedbc8324fbc",
+      "task_role": "quantinuum_tket_unpacked_wave2",
+      "description": "Quantinuum TKET Stock Unpacked - Wave 2 (Mirror)",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:09:29.690337Z",
+      "completed_utc": "2026-12-20T16:09:45.773984Z",
+      "wall_seconds": 10.93,
+      "physical_executables": 33,
+      "shots_per_executable": 512,
+      "physical_shots": 16896,
+      "settled_usd": 7.4808,
+      "stream_archive_relpath": "data/streams/79e70f1c-b237-4233-9eb1-fedbc8324fbc.json.gz",
+      "stream_archive_sha256": "43e91e55bc16a366d8e9cfbe631123c74ae5973787ea99229cffe1822b0de342"
+    },
+    {
+      "execution_order": 9,
+      "task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/9ab0b6ca-ad3e-46aa-84dd-3710c1393d3f",
+      "task_role": "qiskit_sabre_o3_unpacked_wave2",
+      "description": "Qiskit SABRE O3 Stock Unpacked - Wave 2 (Mirror)",
+      "backend": "aws_rigetti_cepheus",
+      "device_arn": "arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q",
+      "submitted_utc": "2026-12-20T16:10:15.204420Z",
+      "completed_utc": "2026-12-20T16:10:30.962608Z",
+      "wall_seconds": 10.84,
+      "physical_executables": 33,
+      "shots_per_executable": 512,
+      "physical_shots": 16896,
+      "settled_usd": 7.4808,
+      "stream_archive_relpath": "data/streams/9ab0b6ca-ad3e-46aa-84dd-3710c1393d3f.json.gz",
+      "stream_archive_sha256": "425399565afaa8b35b4b390357526ca0710f906a55b9f8a2379924f6130c48cc"
+    }
+  ],
+  "arms": {
+    "qiskit_sabre_o3_unpacked": {
+      "arm_key": "qiskit_sabre_o3_unpacked",
+      "display_name": "Qiskit SABRE O3 Stock (Unpacked)",
+      "w1_task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/5f47d721-1380-4c4e-b5ef-64576f59fb72",
+      "w2_task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/9ab0b6ca-ad3e-46aa-84dd-3710c1393d3f",
+      "supercircuits_per_wave": 33,
+      "frames_per_supercircuit": 1,
+      "executables_per_wave": 33,
+      "shots_per_wave": 16896,
+      "total_physical_shots_2waves": 33792,
+      "two_wave_settled_usd": 14.9616,
+      "compiled_cz_gates_per_pass": 543,
+      "min_inter_circuit_graph_distance": 0,
+      "supercircuit_clbit_slices": [
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "median_exec_error_sym_mha": 87.322,
+      "median_exec_error_raw_mha": 433.055,
+      "post_measurement_calibrated_mean_error_mha": 490.387,
+      "post_measurement_calibrated_median_error_mha": 297.206,
+      "molecular_evaluation": {
+        "schema_version": "molecular_energy_eval_v1",
+        "molecule_count": 5,
+        "confirmed_sym_count": 0,
+        "confirmed_raw_count": 0,
+        "target_accuracy_mha": 20.0,
+        "is_full_hamiltonian": false,
+        "mean_exec_error_sym_mha": 304.71,
+        "mean_total_error_fci_sym_mha": 312.051,
+        "mean_se_sym_mha": 23.428,
+        "mean_wave_drift_sym_mha": 7.749,
+        "mean_z_symmetry_retention_pct": 48.81,
+        "mean_exec_error_raw_mha": 609.998,
+        "mean_total_error_fci_raw_mha": 617.339,
+        "mean_se_raw_mha": 18.383,
+        "mean_wave_drift_raw_mha": 50.833,
+        "billing_unit": "shots",
+        "settled_qpu_units": 33792.0,
+        "total_infrastructure_usd": 14.9616,
+        "cost_per_confirmed_sym_units": null,
+        "cost_per_confirmed_sym_usd": null,
+        "unique_two_q_gates_total": null,
+        "mean_two_q_gates": null,
+        "mean_compiled_depth": null,
+        "molecules": [
+          {
+            "molecule_id": "H2_0.74A",
+            "title": "H2 (0.74 A Equilibrium)",
+            "geometry": "R(H-H) = 0.74 A",
+            "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              0,
+              1
+            ],
+            "num_qubits": 4,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 5,
+            "target_accuracy_mha": 20.0,
+            "identity_constant_ha": -0.097066,
+            "e_ideal_measured_ha": -1.137284,
+            "unmeasured_tail_offset_ha": -0.0,
+            "e_partial_measured_sym_primary_ha": -1.045252,
+            "e_partial_measured_sym_confirm_ha": -1.057179,
+            "e_partial_measured_sym_combined_ha": -1.051216,
+            "e_partial_measured_raw_combined_ha": -0.884626,
+            "e_rhf_ha": -1.116759,
+            "e_prep_ha": -1.137284,
+            "e_fci_ha": -1.137284,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -1.045252,
+            "e_sym_confirm_ha": -1.057179,
+            "e_sym_combined_ha": -1.051216,
+            "se_sym_mha": 12.742,
+            "se_sym_primary_mha": 18.376,
+            "se_sym_confirm_mha": 17.678,
+            "ucb95_exec_error_sym_primary_mha": 128.047,
+            "ucb95_exec_error_sym_confirm_mha": 114.752,
+            "ucb95_exec_error_sym_mha": 111.043,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 114.629,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 82.23,
+            "z_symmetry_retention_primary_pct": 82.23,
+            "z_symmetry_retention_confirm_pct": 82.23,
+            "exec_error_vs_prep_sym_mha": 86.068,
+            "total_error_vs_fci_sym_mha": 86.068,
+            "wave_drift_sym_mha": 11.927,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.876996,
+            "e_raw_confirm_ha": -0.892256,
+            "e_raw_combined_ha": -0.884626,
+            "se_raw_primary_mha": 24.586,
+            "se_raw_confirm_mha": 23.903,
+            "se_raw_mha": 17.138,
+            "exec_error_vs_prep_raw_primary_mha": 260.287,
+            "exec_error_vs_prep_raw_confirm_mha": 245.027,
+            "exec_error_vs_prep_raw_mha": 252.657,
+            "ucb95_exec_error_raw_primary_mha": 308.474,
+            "ucb95_exec_error_raw_confirm_mha": 291.877,
+            "ucb95_exec_error_raw_mha": 286.247,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 252.657,
+            "wave_drift_raw_mha": 15.26,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H2_1.50A",
+            "title": "H2 (1.50 A Stretched)",
+            "geometry": "R(H-H) = 1.50 A",
+            "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              0,
+              1
+            ],
+            "num_qubits": 4,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 5,
+            "target_accuracy_mha": 20.0,
+            "identity_constant_ha": -0.491786,
+            "e_ideal_measured_ha": -0.998149,
+            "unmeasured_tail_offset_ha": -0.0,
+            "e_partial_measured_sym_primary_ha": -0.930062,
+            "e_partial_measured_sym_confirm_ha": -0.919257,
+            "e_partial_measured_sym_combined_ha": -0.924681,
+            "e_partial_measured_raw_combined_ha": -0.831619,
+            "e_rhf_ha": -0.910874,
+            "e_prep_ha": -0.998149,
+            "e_fci_ha": -0.998149,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -0.930062,
+            "e_sym_confirm_ha": -0.919257,
+            "e_sym_combined_ha": -0.924681,
+            "se_sym_mha": 7.128,
+            "se_sym_primary_mha": 9.827,
+            "se_sym_confirm_mha": 10.329,
+            "ucb95_exec_error_sym_primary_mha": 87.348,
+            "ucb95_exec_error_sym_confirm_mha": 99.138,
+            "ucb95_exec_error_sym_mha": 87.439,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 89.445,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 81.15,
+            "z_symmetry_retention_primary_pct": 81.45,
+            "z_symmetry_retention_confirm_pct": 80.86,
+            "exec_error_vs_prep_sym_mha": 73.469,
+            "total_error_vs_fci_sym_mha": 73.469,
+            "wave_drift_sym_mha": 10.805,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.838022,
+            "e_raw_confirm_ha": -0.825216,
+            "e_raw_combined_ha": -0.831619,
+            "se_raw_primary_mha": 14.238,
+            "se_raw_confirm_mha": 14.512,
+            "se_raw_mha": 10.164,
+            "exec_error_vs_prep_raw_primary_mha": 160.127,
+            "exec_error_vs_prep_raw_confirm_mha": 172.933,
+            "exec_error_vs_prep_raw_mha": 166.53,
+            "ucb95_exec_error_raw_primary_mha": 188.032,
+            "ucb95_exec_error_raw_confirm_mha": 201.376,
+            "ucb95_exec_error_raw_mha": 186.45,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 166.53,
+            "wave_drift_raw_mha": 12.806,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "LiH_1.595A",
+            "title": "LiH (1.595 A Frozen-Core)",
+            "geometry": "R(Li-H) = 1.595 A (Frozen Li 1s MO [0])",
+            "basis_and_mapping": "STO-3G CAS(2e,3o) MOs [1,4,5] -> 6Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              1,
+              4,
+              5
+            ],
+            "num_qubits": 6,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 13,
+            "total_qwc_groups": 13,
+            "target_accuracy_mha": 25.0,
+            "identity_constant_ha": -6.942109,
+            "e_ideal_measured_ha": -7.877185,
+            "unmeasured_tail_offset_ha": 0.0,
+            "e_partial_measured_sym_primary_ha": -7.789858,
+            "e_partial_measured_sym_confirm_ha": -7.789844,
+            "e_partial_measured_sym_combined_ha": -7.789864,
+            "e_partial_measured_raw_combined_ha": -7.44413,
+            "e_rhf_ha": -7.862024,
+            "e_prep_ha": -7.877185,
+            "e_fci_ha": -7.877185,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -7.789858,
+            "e_sym_confirm_ha": -7.789844,
+            "e_sym_combined_ha": -7.789864,
+            "se_sym_mha": 12.115,
+            "se_sym_primary_mha": 17.141,
+            "se_sym_confirm_mha": 17.16,
+            "ucb95_exec_error_sym_primary_mha": 120.922,
+            "ucb95_exec_error_sym_confirm_mha": 120.974,
+            "ucb95_exec_error_sym_mha": 111.068,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 114.477,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 45.31,
+            "z_symmetry_retention_primary_pct": 45.51,
+            "z_symmetry_retention_confirm_pct": 45.12,
+            "exec_error_vs_prep_sym_mha": 87.322,
+            "total_error_vs_fci_sym_mha": 87.322,
+            "wave_drift_sym_mha": 0.014,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -7.436277,
+            "e_raw_confirm_ha": -7.451984,
+            "e_raw_combined_ha": -7.44413,
+            "se_raw_primary_mha": 21.845,
+            "se_raw_confirm_mha": 20.988,
+            "se_raw_mha": 15.141,
+            "exec_error_vs_prep_raw_primary_mha": 440.909,
+            "exec_error_vs_prep_raw_confirm_mha": 425.202,
+            "exec_error_vs_prep_raw_mha": 433.055,
+            "ucb95_exec_error_raw_primary_mha": 483.724,
+            "ucb95_exec_error_raw_confirm_mha": 466.337,
+            "ucb95_exec_error_raw_mha": 462.73,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 433.055,
+            "wave_drift_raw_mha": 15.707,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H4_1.00A",
+            "title": "Linear H4 (1.00 A Spacing)",
+            "geometry": "Linear H4, d(H-H) = 1.00 A",
+            "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/39 SI-QWC Groups)",
+            "active_spatial_orbitals": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "num_qubits": 8,
+            "is_full_hamiltonian": false,
+            "observable_scope": "partial_hamiltonian_subset_observable",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 39,
+            "target_accuracy_mha": 65.0,
+            "identity_constant_ha": -0.331478,
+            "e_ideal_measured_ha": -2.067358,
+            "unmeasured_tail_offset_ha": -0.083629,
+            "e_partial_measured_sym_primary_ha": -1.140543,
+            "e_partial_measured_sym_confirm_ha": -1.155392,
+            "e_partial_measured_sym_combined_ha": -1.149642,
+            "e_partial_measured_raw_combined_ha": -0.640434,
+            "e_rhf_ha": -2.098546,
+            "e_prep_ha": -2.150987,
+            "e_fci_ha": -2.166387,
+            "ansatz_prep_gap_mha": 15.401,
+            "e_sym_primary_ha": -1.224172,
+            "e_sym_confirm_ha": -1.239022,
+            "e_sym_combined_ha": -1.233271,
+            "se_sym_mha": 58.083,
+            "se_sym_primary_mha": 79.041,
+            "se_sym_confirm_mha": 84.247,
+            "ucb95_exec_error_sym_primary_mha": 1081.732,
+            "ucb95_exec_error_sym_confirm_mha": 1077.085,
+            "ucb95_exec_error_sym_mha": 1031.556,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 1047.902,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 17.38,
+            "z_symmetry_retention_primary_pct": 16.02,
+            "z_symmetry_retention_confirm_pct": 18.75,
+            "exec_error_vs_prep_sym_mha": 917.716,
+            "total_error_vs_fci_sym_mha": 933.116,
+            "wave_drift_sym_mha": 14.85,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.810618,
+            "e_raw_confirm_ha": -0.637508,
+            "e_raw_combined_ha": -0.724063,
+            "se_raw_primary_mha": 38.557,
+            "se_raw_confirm_mha": 45.031,
+            "se_raw_mha": 29.715,
+            "exec_error_vs_prep_raw_primary_mha": 1340.369,
+            "exec_error_vs_prep_raw_confirm_mha": 1513.479,
+            "exec_error_vs_prep_raw_mha": 1426.924,
+            "ucb95_exec_error_raw_primary_mha": 1415.938,
+            "ucb95_exec_error_raw_confirm_mha": 1601.738,
+            "ucb95_exec_error_raw_mha": 1485.163,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 1442.325,
+            "wave_drift_raw_mha": 173.11,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H4_1.50A",
+            "title": "Linear H4 (1.50 A Stretched)",
+            "geometry": "Linear H4, d(H-H) = 1.50 A",
+            "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/37 SI-QWC Groups)",
+            "active_spatial_orbitals": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "num_qubits": 8,
+            "is_full_hamiltonian": false,
+            "observable_scope": "partial_hamiltonian_subset_observable",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 37,
+            "target_accuracy_mha": 65.0,
+            "identity_constant_ha": -0.920943,
+            "e_ideal_measured_ha": -1.748731,
+            "unmeasured_tail_offset_ha": -0.226116,
+            "e_partial_measured_sym_primary_ha": -1.389126,
+            "e_partial_measured_sym_confirm_ha": -1.387977,
+            "e_partial_measured_sym_combined_ha": -1.389754,
+            "e_partial_measured_raw_combined_ha": -0.977908,
+            "e_rhf_ha": -1.829137,
+            "e_prep_ha": -1.974847,
+            "e_fci_ha": -1.99615,
+            "ansatz_prep_gap_mha": 21.304,
+            "e_sym_primary_ha": -1.615241,
+            "e_sym_confirm_ha": -1.614093,
+            "e_sym_combined_ha": -1.61587,
+            "se_sym_mha": 27.07,
+            "se_sym_primary_mha": 34.636,
+            "se_sym_confirm_mha": 43.235,
+            "ucb95_exec_error_sym_primary_mha": 427.491,
+            "ucb95_exec_error_sym_confirm_mha": 445.493,
+            "ucb95_exec_error_sym_mha": 412.034,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 419.653,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 17.97,
+            "z_symmetry_retention_primary_pct": 20.31,
+            "z_symmetry_retention_confirm_pct": 15.62,
+            "exec_error_vs_prep_sym_mha": 358.977,
+            "total_error_vs_fci_sym_mha": 380.281,
+            "wave_drift_sym_mha": 1.148,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -1.222663,
+            "e_raw_confirm_ha": -1.185383,
+            "e_raw_combined_ha": -1.204023,
+            "se_raw_primary_mha": 25.604,
+            "se_raw_confirm_mha": 30.072,
+            "se_raw_mha": 19.757,
+            "exec_error_vs_prep_raw_primary_mha": 752.183,
+            "exec_error_vs_prep_raw_confirm_mha": 789.464,
+            "exec_error_vs_prep_raw_mha": 770.824,
+            "ucb95_exec_error_raw_primary_mha": 802.366,
+            "ucb95_exec_error_raw_confirm_mha": 848.403,
+            "ucb95_exec_error_raw_mha": 809.547,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 792.127,
+            "wave_drift_raw_mha": 37.28,
+            "dual_wave_confirmed_raw": false
+          }
+        ]
+      }
+    },
+    "quantinuum_tket_unpacked": {
+      "arm_key": "quantinuum_tket_unpacked",
+      "display_name": "Quantinuum TKET Stock (Unpacked)",
+      "w1_task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/76f9dbf9-3b22-47e4-9c56-551659e79af2",
+      "w2_task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/79e70f1c-b237-4233-9eb1-fedbc8324fbc",
+      "supercircuits_per_wave": 33,
+      "frames_per_supercircuit": 1,
+      "executables_per_wave": 33,
+      "shots_per_wave": 16896,
+      "total_physical_shots_2waves": 33792,
+      "two_wave_settled_usd": 14.9616,
+      "compiled_cz_gates_per_pass": 665,
+      "min_inter_circuit_graph_distance": 0,
+      "supercircuit_clbit_slices": [
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "median_exec_error_sym_mha": 260.268,
+      "median_exec_error_raw_mha": 649.95,
+      "post_measurement_calibrated_mean_error_mha": 607.328,
+      "post_measurement_calibrated_median_error_mha": 639.616,
+      "molecular_evaluation": {
+        "schema_version": "molecular_energy_eval_v1",
+        "molecule_count": 5,
+        "confirmed_sym_count": 0,
+        "confirmed_raw_count": 0,
+        "target_accuracy_mha": 20.0,
+        "is_full_hamiltonian": false,
+        "mean_exec_error_sym_mha": 305.033,
+        "mean_total_error_fci_sym_mha": 312.374,
+        "mean_se_sym_mha": 23.669,
+        "mean_wave_drift_sym_mha": 49.19,
+        "mean_z_symmetry_retention_pct": 43.13,
+        "mean_exec_error_raw_mha": 658.213,
+        "mean_total_error_fci_raw_mha": 665.554,
+        "mean_se_raw_mha": 19.086,
+        "mean_wave_drift_raw_mha": 19.374,
+        "billing_unit": "shots",
+        "settled_qpu_units": 33792.0,
+        "total_infrastructure_usd": 14.9616,
+        "cost_per_confirmed_sym_units": null,
+        "cost_per_confirmed_sym_usd": null,
+        "unique_two_q_gates_total": null,
+        "mean_two_q_gates": null,
+        "mean_compiled_depth": null,
+        "molecules": [
+          {
+            "molecule_id": "H2_0.74A",
+            "title": "H2 (0.74 A Equilibrium)",
+            "geometry": "R(H-H) = 0.74 A",
+            "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              0,
+              1
+            ],
+            "num_qubits": 4,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 5,
+            "target_accuracy_mha": 20.0,
+            "identity_constant_ha": -0.097066,
+            "e_ideal_measured_ha": -1.137284,
+            "unmeasured_tail_offset_ha": -0.0,
+            "e_partial_measured_sym_primary_ha": -1.083477,
+            "e_partial_measured_sym_confirm_ha": -1.087767,
+            "e_partial_measured_sym_combined_ha": -1.08565,
+            "e_partial_measured_raw_combined_ha": -0.872458,
+            "e_rhf_ha": -1.116759,
+            "e_prep_ha": -1.137284,
+            "e_fci_ha": -1.137284,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -1.083477,
+            "e_sym_confirm_ha": -1.087767,
+            "e_sym_combined_ha": -1.08565,
+            "se_sym_mha": 9.824,
+            "se_sym_primary_mha": 14.208,
+            "se_sym_confirm_mha": 13.609,
+            "ucb95_exec_error_sym_primary_mha": 81.654,
+            "ucb95_exec_error_sym_confirm_mha": 76.189,
+            "ucb95_exec_error_sym_mha": 70.888,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 73.653,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 78.03,
+            "z_symmetry_retention_primary_pct": 76.17,
+            "z_symmetry_retention_confirm_pct": 79.88,
+            "exec_error_vs_prep_sym_mha": 51.634,
+            "total_error_vs_fci_sym_mha": 51.634,
+            "wave_drift_sym_mha": 4.29,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.859044,
+            "e_raw_confirm_ha": -0.885873,
+            "e_raw_combined_ha": -0.872458,
+            "se_raw_primary_mha": 24.176,
+            "se_raw_confirm_mha": 23.825,
+            "se_raw_mha": 16.968,
+            "exec_error_vs_prep_raw_primary_mha": 278.24,
+            "exec_error_vs_prep_raw_confirm_mha": 251.411,
+            "exec_error_vs_prep_raw_mha": 264.826,
+            "ucb95_exec_error_raw_primary_mha": 325.625,
+            "ucb95_exec_error_raw_confirm_mha": 298.107,
+            "ucb95_exec_error_raw_mha": 298.082,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 264.826,
+            "wave_drift_raw_mha": 26.829,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H2_1.50A",
+            "title": "H2 (1.50 A Stretched)",
+            "geometry": "R(H-H) = 1.50 A",
+            "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              0,
+              1
+            ],
+            "num_qubits": 4,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 5,
+            "target_accuracy_mha": 20.0,
+            "identity_constant_ha": -0.491786,
+            "e_ideal_measured_ha": -0.998149,
+            "unmeasured_tail_offset_ha": -0.0,
+            "e_partial_measured_sym_primary_ha": -0.919338,
+            "e_partial_measured_sym_confirm_ha": -0.951829,
+            "e_partial_measured_sym_combined_ha": -0.935601,
+            "e_partial_measured_raw_combined_ha": -0.814875,
+            "e_rhf_ha": -0.910874,
+            "e_prep_ha": -0.998149,
+            "e_fci_ha": -0.998149,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -0.919338,
+            "e_sym_confirm_ha": -0.951829,
+            "e_sym_combined_ha": -0.935601,
+            "se_sym_mha": 6.926,
+            "se_sym_primary_mha": 10.417,
+            "se_sym_confirm_mha": 9.094,
+            "ucb95_exec_error_sym_primary_mha": 99.228,
+            "ucb95_exec_error_sym_confirm_mha": 64.144,
+            "ucb95_exec_error_sym_mha": 76.124,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 78.073,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 76.66,
+            "z_symmetry_retention_primary_pct": 76.56,
+            "z_symmetry_retention_confirm_pct": 76.76,
+            "exec_error_vs_prep_sym_mha": 62.549,
+            "total_error_vs_fci_sym_mha": 62.549,
+            "wave_drift_sym_mha": 32.491,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.809967,
+            "e_raw_confirm_ha": -0.819783,
+            "e_raw_combined_ha": -0.814875,
+            "se_raw_primary_mha": 14.702,
+            "se_raw_confirm_mha": 15.807,
+            "se_raw_mha": 10.789,
+            "exec_error_vs_prep_raw_primary_mha": 188.182,
+            "exec_error_vs_prep_raw_confirm_mha": 178.367,
+            "exec_error_vs_prep_raw_mha": 183.275,
+            "ucb95_exec_error_raw_primary_mha": 216.998,
+            "ucb95_exec_error_raw_confirm_mha": 209.347,
+            "ucb95_exec_error_raw_mha": 204.421,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 183.275,
+            "wave_drift_raw_mha": 9.815,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "LiH_1.595A",
+            "title": "LiH (1.595 A Frozen-Core)",
+            "geometry": "R(Li-H) = 1.595 A (Frozen Li 1s MO [0])",
+            "basis_and_mapping": "STO-3G CAS(2e,3o) MOs [1,4,5] -> 6Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              1,
+              4,
+              5
+            ],
+            "num_qubits": 6,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 13,
+            "total_qwc_groups": 13,
+            "target_accuracy_mha": 25.0,
+            "identity_constant_ha": -6.942109,
+            "e_ideal_measured_ha": -7.877185,
+            "unmeasured_tail_offset_ha": 0.0,
+            "e_partial_measured_sym_primary_ha": -7.604315,
+            "e_partial_measured_sym_confirm_ha": -7.629205,
+            "e_partial_measured_sym_combined_ha": -7.616918,
+            "e_partial_measured_raw_combined_ha": -7.227236,
+            "e_rhf_ha": -7.862024,
+            "e_prep_ha": -7.877185,
+            "e_fci_ha": -7.877185,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -7.604315,
+            "e_sym_confirm_ha": -7.629205,
+            "e_sym_combined_ha": -7.616918,
+            "se_sym_mha": 19.875,
+            "se_sym_primary_mha": 27.875,
+            "se_sym_confirm_mha": 28.376,
+            "ucb95_exec_error_sym_primary_mha": 327.504,
+            "ucb95_exec_error_sym_confirm_mha": 303.597,
+            "ucb95_exec_error_sym_mha": 299.221,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 304.814,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 29.3,
+            "z_symmetry_retention_primary_pct": 28.91,
+            "z_symmetry_retention_confirm_pct": 29.69,
+            "exec_error_vs_prep_sym_mha": 260.268,
+            "total_error_vs_fci_sym_mha": 260.268,
+            "wave_drift_sym_mha": 24.89,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -7.23419,
+            "e_raw_confirm_ha": -7.220281,
+            "e_raw_combined_ha": -7.227236,
+            "se_raw_primary_mha": 23.476,
+            "se_raw_confirm_mha": 26.6,
+            "se_raw_mha": 17.732,
+            "exec_error_vs_prep_raw_primary_mha": 642.996,
+            "exec_error_vs_prep_raw_confirm_mha": 656.904,
+            "exec_error_vs_prep_raw_mha": 649.95,
+            "ucb95_exec_error_raw_primary_mha": 689.008,
+            "ucb95_exec_error_raw_confirm_mha": 709.039,
+            "ucb95_exec_error_raw_mha": 684.704,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 649.95,
+            "wave_drift_raw_mha": 13.908,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H4_1.00A",
+            "title": "Linear H4 (1.00 A Spacing)",
+            "geometry": "Linear H4, d(H-H) = 1.00 A",
+            "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/39 SI-QWC Groups)",
+            "active_spatial_orbitals": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "num_qubits": 8,
+            "is_full_hamiltonian": false,
+            "observable_scope": "partial_hamiltonian_subset_observable",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 39,
+            "target_accuracy_mha": 65.0,
+            "identity_constant_ha": -0.331478,
+            "e_ideal_measured_ha": -2.067358,
+            "unmeasured_tail_offset_ha": -0.083629,
+            "e_partial_measured_sym_primary_ha": -1.199876,
+            "e_partial_measured_sym_confirm_ha": -1.30882,
+            "e_partial_measured_sym_combined_ha": -1.249763,
+            "e_partial_measured_raw_combined_ha": -0.559147,
+            "e_rhf_ha": -2.098546,
+            "e_prep_ha": -2.150987,
+            "e_fci_ha": -2.166387,
+            "ansatz_prep_gap_mha": 15.401,
+            "e_sym_primary_ha": -1.283505,
+            "e_sym_confirm_ha": -1.392449,
+            "e_sym_combined_ha": -1.333392,
+            "se_sym_mha": 55.77,
+            "se_sym_primary_mha": 76.714,
+            "se_sym_confirm_mha": 81.255,
+            "ucb95_exec_error_sym_primary_mha": 1017.838,
+            "ucb95_exec_error_sym_confirm_mha": 917.795,
+            "ucb95_exec_error_sym_mha": 926.9,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 942.596,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 15.04,
+            "z_symmetry_retention_primary_pct": 16.6,
+            "z_symmetry_retention_confirm_pct": 13.48,
+            "exec_error_vs_prep_sym_mha": 817.594,
+            "total_error_vs_fci_sym_mha": 832.995,
+            "wave_drift_sym_mha": 108.944,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.625685,
+            "e_raw_confirm_ha": -0.659868,
+            "e_raw_combined_ha": -0.642776,
+            "se_raw_primary_mha": 44.822,
+            "se_raw_confirm_mha": 44.501,
+            "se_raw_mha": 31.567,
+            "exec_error_vs_prep_raw_primary_mha": 1525.302,
+            "exec_error_vs_prep_raw_confirm_mha": 1491.119,
+            "exec_error_vs_prep_raw_mha": 1508.21,
+            "ucb95_exec_error_raw_primary_mha": 1613.151,
+            "ucb95_exec_error_raw_confirm_mha": 1578.338,
+            "ucb95_exec_error_raw_mha": 1570.08,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 1523.611,
+            "wave_drift_raw_mha": 34.183,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H4_1.50A",
+            "title": "Linear H4 (1.50 A Stretched)",
+            "geometry": "Linear H4, d(H-H) = 1.50 A",
+            "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/37 SI-QWC Groups)",
+            "active_spatial_orbitals": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "num_qubits": 8,
+            "is_full_hamiltonian": false,
+            "observable_scope": "partial_hamiltonian_subset_observable",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 37,
+            "target_accuracy_mha": 65.0,
+            "identity_constant_ha": -0.920943,
+            "e_ideal_measured_ha": -1.748731,
+            "unmeasured_tail_offset_ha": -0.226116,
+            "e_partial_measured_sym_primary_ha": -1.378933,
+            "e_partial_measured_sym_confirm_ha": -1.454266,
+            "e_partial_measured_sym_combined_ha": -1.415611,
+            "e_partial_measured_raw_combined_ha": -1.063928,
+            "e_rhf_ha": -1.829137,
+            "e_prep_ha": -1.974847,
+            "e_fci_ha": -1.99615,
+            "ansatz_prep_gap_mha": 21.304,
+            "e_sym_primary_ha": -1.605049,
+            "e_sym_confirm_ha": -1.680382,
+            "e_sym_combined_ha": -1.641726,
+            "se_sym_mha": 25.951,
+            "se_sym_primary_mha": 35.136,
+            "se_sym_confirm_mha": 38.329,
+            "ucb95_exec_error_sym_primary_mha": 438.663,
+            "ucb95_exec_error_sym_confirm_mha": 369.589,
+            "ucb95_exec_error_sym_mha": 383.983,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 391.287,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 16.6,
+            "z_symmetry_retention_primary_pct": 17.19,
+            "z_symmetry_retention_confirm_pct": 16.02,
+            "exec_error_vs_prep_sym_mha": 333.12,
+            "total_error_vs_fci_sym_mha": 354.424,
+            "wave_drift_sym_mha": 75.333,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -1.296112,
+            "e_raw_confirm_ha": -1.283975,
+            "e_raw_combined_ha": -1.290044,
+            "se_raw_primary_mha": 26.208,
+            "se_raw_confirm_mha": 25.764,
+            "se_raw_mha": 18.374,
+            "exec_error_vs_prep_raw_primary_mha": 678.735,
+            "exec_error_vs_prep_raw_confirm_mha": 690.871,
+            "exec_error_vs_prep_raw_mha": 684.803,
+            "ucb95_exec_error_raw_primary_mha": 730.101,
+            "ucb95_exec_error_raw_confirm_mha": 741.367,
+            "ucb95_exec_error_raw_mha": 720.815,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 706.107,
+            "wave_drift_raw_mha": 12.137,
+            "dual_wave_confirmed_raw": false
+          }
+        ]
+      }
+    },
+    "prometheus_expectation_unpacked": {
+      "arm_key": "prometheus_expectation_unpacked",
+      "display_name": "Prometheus Expectation Regime (Unpacked)",
+      "w1_task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/3a526c38-76a3-4cce-be34-213334c8696e",
+      "w2_task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/594ac883-5ddf-43e5-b247-c7fd24cfded0",
+      "supercircuits_per_wave": 33,
+      "frames_per_supercircuit": 2,
+      "executables_per_wave": 66,
+      "shots_per_wave": 16896,
+      "total_physical_shots_2waves": 33792,
+      "two_wave_settled_usd": 14.9616,
+      "compiled_cz_gates_per_pass": 543,
+      "min_inter_circuit_graph_distance": 0,
+      "supercircuit_clbit_slices": [
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "median_exec_error_sym_mha": 93.543,
+      "median_exec_error_raw_mha": 351.874,
+      "post_measurement_calibrated_mean_error_mha": 491.799,
+      "post_measurement_calibrated_median_error_mha": 322.399,
+      "molecular_evaluation": {
+        "schema_version": "molecular_energy_eval_v1",
+        "molecule_count": 5,
+        "confirmed_sym_count": 0,
+        "confirmed_raw_count": 0,
+        "target_accuracy_mha": 20.0,
+        "is_full_hamiltonian": false,
+        "mean_exec_error_sym_mha": 186.36,
+        "mean_total_error_fci_sym_mha": 193.701,
+        "mean_se_sym_mha": 17.988,
+        "mean_wave_drift_sym_mha": 12.361,
+        "mean_z_symmetry_retention_pct": 53.73,
+        "mean_exec_error_raw_mha": 521.249,
+        "mean_total_error_fci_raw_mha": 528.59,
+        "mean_se_raw_mha": 18.74,
+        "mean_wave_drift_raw_mha": 33.408,
+        "billing_unit": "shots",
+        "settled_qpu_units": 33792.0,
+        "total_infrastructure_usd": 14.9616,
+        "cost_per_confirmed_sym_units": null,
+        "cost_per_confirmed_sym_usd": null,
+        "unique_two_q_gates_total": null,
+        "mean_two_q_gates": null,
+        "mean_compiled_depth": null,
+        "molecules": [
+          {
+            "molecule_id": "H2_0.74A",
+            "title": "H2 (0.74 A Equilibrium)",
+            "geometry": "R(H-H) = 0.74 A",
+            "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              0,
+              1
+            ],
+            "num_qubits": 4,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 5,
+            "target_accuracy_mha": 20.0,
+            "identity_constant_ha": -0.097066,
+            "e_ideal_measured_ha": -1.137284,
+            "unmeasured_tail_offset_ha": -0.0,
+            "e_partial_measured_sym_primary_ha": -1.099453,
+            "e_partial_measured_sym_confirm_ha": -1.09406,
+            "e_partial_measured_sym_combined_ha": -1.096734,
+            "e_partial_measured_raw_combined_ha": -0.851932,
+            "e_rhf_ha": -1.116759,
+            "e_prep_ha": -1.137284,
+            "e_fci_ha": -1.137284,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -1.099453,
+            "e_sym_confirm_ha": -1.09406,
+            "e_sym_combined_ha": -1.096734,
+            "se_sym_mha": 9.3,
+            "se_sym_primary_mha": 13.217,
+            "se_sym_confirm_mha": 13.08,
+            "ucb95_exec_error_sym_primary_mha": 63.736,
+            "ucb95_exec_error_sym_confirm_mha": 68.86,
+            "ucb95_exec_error_sym_mha": 58.778,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 61.395,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 75.59,
+            "z_symmetry_retention_primary_pct": 78.12,
+            "z_symmetry_retention_confirm_pct": 73.05,
+            "exec_error_vs_prep_sym_mha": 40.55,
+            "total_error_vs_fci_sym_mha": 40.55,
+            "wave_drift_sym_mha": 5.393,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.867184,
+            "e_raw_confirm_ha": -0.836679,
+            "e_raw_combined_ha": -0.851932,
+            "se_raw_primary_mha": 25.581,
+            "se_raw_confirm_mha": 24.504,
+            "se_raw_mha": 17.707,
+            "exec_error_vs_prep_raw_primary_mha": 270.1,
+            "exec_error_vs_prep_raw_confirm_mha": 300.605,
+            "exec_error_vs_prep_raw_mha": 285.352,
+            "ucb95_exec_error_raw_primary_mha": 320.237,
+            "ucb95_exec_error_raw_confirm_mha": 348.632,
+            "ucb95_exec_error_raw_mha": 320.058,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 285.352,
+            "wave_drift_raw_mha": 30.505,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H2_1.50A",
+            "title": "H2 (1.50 A Stretched)",
+            "geometry": "R(H-H) = 1.50 A",
+            "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              0,
+              1
+            ],
+            "num_qubits": 4,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 5,
+            "target_accuracy_mha": 20.0,
+            "identity_constant_ha": -0.491786,
+            "e_ideal_measured_ha": -0.998149,
+            "unmeasured_tail_offset_ha": -0.0,
+            "e_partial_measured_sym_primary_ha": -0.947644,
+            "e_partial_measured_sym_confirm_ha": -0.948014,
+            "e_partial_measured_sym_combined_ha": -0.947834,
+            "e_partial_measured_raw_combined_ha": -0.823904,
+            "e_rhf_ha": -0.910874,
+            "e_prep_ha": -0.998149,
+            "e_fci_ha": -0.998149,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -0.947644,
+            "e_sym_confirm_ha": -0.948014,
+            "e_sym_combined_ha": -0.947834,
+            "se_sym_mha": 6.862,
+            "se_sym_primary_mha": 9.689,
+            "se_sym_confirm_mha": 9.73,
+            "ucb95_exec_error_sym_primary_mha": 69.496,
+            "ucb95_exec_error_sym_confirm_mha": 69.206,
+            "ucb95_exec_error_sym_mha": 63.765,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 65.696,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 77.05,
+            "z_symmetry_retention_primary_pct": 77.54,
+            "z_symmetry_retention_confirm_pct": 76.56,
+            "exec_error_vs_prep_sym_mha": 50.316,
+            "total_error_vs_fci_sym_mha": 50.316,
+            "wave_drift_sym_mha": 0.37,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.823314,
+            "e_raw_confirm_ha": -0.824493,
+            "e_raw_combined_ha": -0.823904,
+            "se_raw_primary_mha": 15.497,
+            "se_raw_confirm_mha": 15.458,
+            "se_raw_mha": 10.939,
+            "exec_error_vs_prep_raw_primary_mha": 174.835,
+            "exec_error_vs_prep_raw_confirm_mha": 173.656,
+            "exec_error_vs_prep_raw_mha": 174.246,
+            "ucb95_exec_error_raw_primary_mha": 205.208,
+            "ucb95_exec_error_raw_confirm_mha": 203.954,
+            "ucb95_exec_error_raw_mha": 195.686,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 174.246,
+            "wave_drift_raw_mha": 1.179,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "LiH_1.595A",
+            "title": "LiH (1.595 A Frozen-Core)",
+            "geometry": "R(Li-H) = 1.595 A (Frozen Li 1s MO [0])",
+            "basis_and_mapping": "STO-3G CAS(2e,3o) MOs [1,4,5] -> 6Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              1,
+              4,
+              5
+            ],
+            "num_qubits": 6,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 13,
+            "total_qwc_groups": 13,
+            "target_accuracy_mha": 25.0,
+            "identity_constant_ha": -6.942109,
+            "e_ideal_measured_ha": -7.877185,
+            "unmeasured_tail_offset_ha": 0.0,
+            "e_partial_measured_sym_primary_ha": -7.78495,
+            "e_partial_measured_sym_confirm_ha": -7.78242,
+            "e_partial_measured_sym_combined_ha": -7.783642,
+            "e_partial_measured_raw_combined_ha": -7.525311,
+            "e_rhf_ha": -7.862024,
+            "e_prep_ha": -7.877185,
+            "e_fci_ha": -7.877185,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -7.78495,
+            "e_sym_confirm_ha": -7.78242,
+            "e_sym_combined_ha": -7.783642,
+            "se_sym_mha": 10.679,
+            "se_sym_primary_mha": 15.193,
+            "se_sym_confirm_mha": 15.034,
+            "ucb95_exec_error_sym_primary_mha": 122.014,
+            "ucb95_exec_error_sym_confirm_mha": 124.233,
+            "ucb95_exec_error_sym_mha": 114.473,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 117.478,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 57.91,
+            "z_symmetry_retention_primary_pct": 56.64,
+            "z_symmetry_retention_confirm_pct": 59.18,
+            "exec_error_vs_prep_sym_mha": 93.543,
+            "total_error_vs_fci_sym_mha": 93.543,
+            "wave_drift_sym_mha": 2.53,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -7.519899,
+            "e_raw_confirm_ha": -7.530723,
+            "e_raw_combined_ha": -7.525311,
+            "se_raw_primary_mha": 22.972,
+            "se_raw_confirm_mha": 21.442,
+            "se_raw_mha": 15.705,
+            "exec_error_vs_prep_raw_primary_mha": 357.287,
+            "exec_error_vs_prep_raw_confirm_mha": 346.462,
+            "exec_error_vs_prep_raw_mha": 351.874,
+            "ucb95_exec_error_raw_primary_mha": 402.311,
+            "ucb95_exec_error_raw_confirm_mha": 388.489,
+            "ucb95_exec_error_raw_mha": 382.656,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 351.874,
+            "wave_drift_raw_mha": 10.824,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H4_1.00A",
+            "title": "Linear H4 (1.00 A Spacing)",
+            "geometry": "Linear H4, d(H-H) = 1.00 A",
+            "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/39 SI-QWC Groups)",
+            "active_spatial_orbitals": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "num_qubits": 8,
+            "is_full_hamiltonian": false,
+            "observable_scope": "partial_hamiltonian_subset_observable",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 39,
+            "target_accuracy_mha": 65.0,
+            "identity_constant_ha": -0.331478,
+            "e_ideal_measured_ha": -2.067358,
+            "unmeasured_tail_offset_ha": -0.083629,
+            "e_partial_measured_sym_primary_ha": -1.597633,
+            "e_partial_measured_sym_confirm_ha": -1.61417,
+            "e_partial_measured_sym_combined_ha": -1.605901,
+            "e_partial_measured_raw_combined_ha": -0.922749,
+            "e_rhf_ha": -2.098546,
+            "e_prep_ha": -2.150987,
+            "e_fci_ha": -2.166387,
+            "ansatz_prep_gap_mha": 15.401,
+            "e_sym_primary_ha": -1.681262,
+            "e_sym_confirm_ha": -1.697799,
+            "e_sym_combined_ha": -1.68953,
+            "se_sym_mha": 40.311,
+            "se_sym_primary_mha": 57.137,
+            "se_sym_confirm_mha": 57.058,
+            "ucb95_exec_error_sym_primary_mha": 581.711,
+            "ucb95_exec_error_sym_confirm_mha": 565.018,
+            "ucb95_exec_error_sym_mha": 540.464,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 551.809,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 29.88,
+            "z_symmetry_retention_primary_pct": 29.88,
+            "z_symmetry_retention_confirm_pct": 29.88,
+            "exec_error_vs_prep_sym_mha": 461.456,
+            "total_error_vs_fci_sym_mha": 476.857,
+            "wave_drift_sym_mha": 16.537,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.951947,
+            "e_raw_confirm_ha": -1.060809,
+            "e_raw_combined_ha": -1.006378,
+            "se_raw_primary_mha": 45.098,
+            "se_raw_confirm_mha": 41.754,
+            "se_raw_mha": 30.758,
+            "exec_error_vs_prep_raw_primary_mha": 1199.04,
+            "exec_error_vs_prep_raw_confirm_mha": 1090.178,
+            "exec_error_vs_prep_raw_mha": 1144.609,
+            "ucb95_exec_error_raw_primary_mha": 1287.431,
+            "ucb95_exec_error_raw_confirm_mha": 1172.013,
+            "ucb95_exec_error_raw_mha": 1204.894,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 1160.01,
+            "wave_drift_raw_mha": 108.862,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H4_1.50A",
+            "title": "Linear H4 (1.50 A Stretched)",
+            "geometry": "Linear H4, d(H-H) = 1.50 A",
+            "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/37 SI-QWC Groups)",
+            "active_spatial_orbitals": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "num_qubits": 8,
+            "is_full_hamiltonian": false,
+            "observable_scope": "partial_hamiltonian_subset_observable",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 37,
+            "target_accuracy_mha": 65.0,
+            "identity_constant_ha": -0.920943,
+            "e_ideal_measured_ha": -1.748731,
+            "unmeasured_tail_offset_ha": -0.226116,
+            "e_partial_measured_sym_primary_ha": -1.443824,
+            "e_partial_measured_sym_confirm_ha": -1.480799,
+            "e_partial_measured_sym_combined_ha": -1.462797,
+            "e_partial_measured_raw_combined_ha": -1.098568,
+            "e_rhf_ha": -1.829137,
+            "e_prep_ha": -1.974847,
+            "e_fci_ha": -1.99615,
+            "ansatz_prep_gap_mha": 21.304,
+            "e_sym_primary_ha": -1.669939,
+            "e_sym_confirm_ha": -1.706915,
+            "e_sym_combined_ha": -1.688912,
+            "se_sym_mha": 22.79,
+            "se_sym_primary_mha": 33.781,
+            "se_sym_confirm_mha": 30.635,
+            "ucb95_exec_error_sym_primary_mha": 371.116,
+            "ucb95_exec_error_sym_confirm_mha": 327.974,
+            "ucb95_exec_error_sym_mha": 330.601,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 337.015,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 28.22,
+            "z_symmetry_retention_primary_pct": 27.73,
+            "z_symmetry_retention_confirm_pct": 28.71,
+            "exec_error_vs_prep_sym_mha": 285.934,
+            "total_error_vs_fci_sym_mha": 307.238,
+            "wave_drift_sym_mha": 36.976,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -1.332519,
+            "e_raw_confirm_ha": -1.316849,
+            "e_raw_combined_ha": -1.324684,
+            "se_raw_primary_mha": 26.27,
+            "se_raw_confirm_mha": 26.333,
+            "se_raw_mha": 18.59,
+            "exec_error_vs_prep_raw_primary_mha": 642.328,
+            "exec_error_vs_prep_raw_confirm_mha": 657.998,
+            "exec_error_vs_prep_raw_mha": 650.163,
+            "ucb95_exec_error_raw_primary_mha": 693.817,
+            "ucb95_exec_error_raw_confirm_mha": 709.61,
+            "ucb95_exec_error_raw_mha": 686.599,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 671.467,
+            "wave_drift_raw_mha": 15.67,
+            "dual_wave_confirmed_raw": false
+          }
+        ]
+      }
+    },
+    "prometheus_multiplexed_halo_packed": {
+      "arm_key": "prometheus_multiplexed_halo_packed",
+      "display_name": "Prometheus Multiplexed Halo-Packed (d_G >= 3)",
+      "w1_task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/2b932f8e-d914-4553-ba7c-ef1825651763",
+      "w2_task_arn": "arn:aws:braket:us-west-1:893688540163:quantum-task/5b257377-f5bc-4e43-8c38-64454ec3744e",
+      "supercircuits_per_wave": 13,
+      "frames_per_supercircuit": 2,
+      "executables_per_wave": 26,
+      "shots_per_wave": 6656,
+      "total_physical_shots_2waves": 13312,
+      "two_wave_settled_usd": 6.2576,
+      "compiled_cz_gates_per_pass": 543,
+      "min_inter_circuit_graph_distance": 3,
+      "supercircuit_clbit_slices": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            12,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            12,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            12,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            12,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            12,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            12,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ]
+      ],
+      "median_exec_error_sym_mha": 66.606,
+      "median_exec_error_raw_mha": 276.756,
+      "post_measurement_calibrated_mean_error_mha": 490.157,
+      "post_measurement_calibrated_median_error_mha": 241.703,
+      "molecular_evaluation": {
+        "schema_version": "molecular_energy_eval_v1",
+        "molecule_count": 5,
+        "confirmed_sym_count": 0,
+        "confirmed_raw_count": 0,
+        "target_accuracy_mha": 20.0,
+        "is_full_hamiltonian": false,
+        "mean_exec_error_sym_mha": 201.501,
+        "mean_total_error_fci_sym_mha": 208.842,
+        "mean_se_sym_mha": 18.922,
+        "mean_wave_drift_sym_mha": 91.846,
+        "mean_z_symmetry_retention_pct": 53.54,
+        "mean_exec_error_raw_mha": 519.549,
+        "mean_total_error_fci_raw_mha": 526.89,
+        "mean_se_raw_mha": 17.724,
+        "mean_wave_drift_raw_mha": 64.529,
+        "billing_unit": "shots",
+        "settled_qpu_units": 13312.0,
+        "total_infrastructure_usd": 6.2576,
+        "cost_per_confirmed_sym_units": null,
+        "cost_per_confirmed_sym_usd": null,
+        "unique_two_q_gates_total": null,
+        "mean_two_q_gates": null,
+        "mean_compiled_depth": null,
+        "molecules": [
+          {
+            "molecule_id": "H2_0.74A",
+            "title": "H2 (0.74 A Equilibrium)",
+            "geometry": "R(H-H) = 0.74 A",
+            "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              0,
+              1
+            ],
+            "num_qubits": 4,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 5,
+            "target_accuracy_mha": 20.0,
+            "identity_constant_ha": -0.097066,
+            "e_ideal_measured_ha": -1.137284,
+            "unmeasured_tail_offset_ha": -0.0,
+            "e_partial_measured_sym_primary_ha": -1.108024,
+            "e_partial_measured_sym_confirm_ha": -1.088843,
+            "e_partial_measured_sym_combined_ha": -1.098839,
+            "e_partial_measured_raw_combined_ha": -0.892805,
+            "e_rhf_ha": -1.116759,
+            "e_prep_ha": -1.137284,
+            "e_fci_ha": -1.137284,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -1.108024,
+            "e_sym_confirm_ha": -1.088843,
+            "e_sym_combined_ha": -1.098839,
+            "se_sym_mha": 8.577,
+            "se_sym_primary_mha": 11.073,
+            "se_sym_confirm_mha": 13.308,
+            "ucb95_exec_error_sym_primary_mha": 50.963,
+            "ucb95_exec_error_sym_confirm_mha": 74.524,
+            "ucb95_exec_error_sym_mha": 55.256,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 57.67,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 78.71,
+            "z_symmetry_retention_primary_pct": 83.2,
+            "z_symmetry_retention_confirm_pct": 74.22,
+            "exec_error_vs_prep_sym_mha": 38.444,
+            "total_error_vs_fci_sym_mha": 38.444,
+            "wave_drift_sym_mha": 19.182,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.954381,
+            "e_raw_confirm_ha": -0.831228,
+            "e_raw_combined_ha": -0.892805,
+            "se_raw_primary_mha": 20.382,
+            "se_raw_confirm_mha": 25.648,
+            "se_raw_mha": 16.476,
+            "exec_error_vs_prep_raw_primary_mha": 182.903,
+            "exec_error_vs_prep_raw_confirm_mha": 306.056,
+            "exec_error_vs_prep_raw_mha": 244.479,
+            "ucb95_exec_error_raw_primary_mha": 222.851,
+            "ucb95_exec_error_raw_confirm_mha": 356.326,
+            "ucb95_exec_error_raw_mha": 276.772,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 244.479,
+            "wave_drift_raw_mha": 123.153,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H2_1.50A",
+            "title": "H2 (1.50 A Stretched)",
+            "geometry": "R(H-H) = 1.50 A",
+            "basis_and_mapping": "STO-3G CAS(2e,2o) -> 4Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              0,
+              1
+            ],
+            "num_qubits": 4,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 5,
+            "target_accuracy_mha": 20.0,
+            "identity_constant_ha": -0.491786,
+            "e_ideal_measured_ha": -0.998149,
+            "unmeasured_tail_offset_ha": -0.0,
+            "e_partial_measured_sym_primary_ha": -0.940399,
+            "e_partial_measured_sym_confirm_ha": -0.922618,
+            "e_partial_measured_sym_combined_ha": -0.931543,
+            "e_partial_measured_raw_combined_ha": -0.837724,
+            "e_rhf_ha": -0.910874,
+            "e_prep_ha": -0.998149,
+            "e_fci_ha": -0.998149,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -0.940399,
+            "e_sym_confirm_ha": -0.922618,
+            "e_sym_combined_ha": -0.931543,
+            "se_sym_mha": 7.255,
+            "se_sym_primary_mha": 9.99,
+            "se_sym_confirm_mha": 10.537,
+            "ucb95_exec_error_sym_primary_mha": 77.33,
+            "ucb95_exec_error_sym_confirm_mha": 96.183,
+            "ucb95_exec_error_sym_mha": 80.825,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 82.866,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 77.83,
+            "z_symmetry_retention_primary_pct": 78.52,
+            "z_symmetry_retention_confirm_pct": 77.15,
+            "exec_error_vs_prep_sym_mha": 66.606,
+            "total_error_vs_fci_sym_mha": 66.606,
+            "wave_drift_sym_mha": 17.781,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.847026,
+            "e_raw_confirm_ha": -0.828422,
+            "e_raw_combined_ha": -0.837724,
+            "se_raw_primary_mha": 13.732,
+            "se_raw_confirm_mha": 13.94,
+            "se_raw_mha": 9.781,
+            "exec_error_vs_prep_raw_primary_mha": 151.123,
+            "exec_error_vs_prep_raw_confirm_mha": 169.727,
+            "exec_error_vs_prep_raw_mha": 160.425,
+            "ucb95_exec_error_raw_primary_mha": 178.037,
+            "ucb95_exec_error_raw_confirm_mha": 197.05,
+            "ucb95_exec_error_raw_mha": 179.595,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 160.425,
+            "wave_drift_raw_mha": 18.604,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "LiH_1.595A",
+            "title": "LiH (1.595 A Frozen-Core)",
+            "geometry": "R(Li-H) = 1.595 A (Frozen Li 1s MO [0])",
+            "basis_and_mapping": "STO-3G CAS(2e,3o) MOs [1,4,5] -> 6Q Untapered Jordan-Wigner",
+            "active_spatial_orbitals": [
+              1,
+              4,
+              5
+            ],
+            "num_qubits": 6,
+            "is_full_hamiltonian": true,
+            "observable_scope": "full_active_space_hamiltonian",
+            "measured_qwc_groups": 13,
+            "total_qwc_groups": 13,
+            "target_accuracy_mha": 25.0,
+            "identity_constant_ha": -6.942109,
+            "e_ideal_measured_ha": -7.877185,
+            "unmeasured_tail_offset_ha": 0.0,
+            "e_partial_measured_sym_primary_ha": -7.821228,
+            "e_partial_measured_sym_confirm_ha": -7.808564,
+            "e_partial_measured_sym_combined_ha": -7.814906,
+            "e_partial_measured_raw_combined_ha": -7.600429,
+            "e_rhf_ha": -7.862024,
+            "e_prep_ha": -7.877185,
+            "e_fci_ha": -7.877185,
+            "ansatz_prep_gap_mha": 0.0,
+            "e_sym_primary_ha": -7.821228,
+            "e_sym_confirm_ha": -7.808564,
+            "e_sym_combined_ha": -7.814906,
+            "se_sym_mha": 8.316,
+            "se_sym_primary_mha": 10.873,
+            "se_sym_confirm_mha": 12.597,
+            "ucb95_exec_error_sym_primary_mha": 77.269,
+            "ucb95_exec_error_sym_confirm_mha": 93.311,
+            "ucb95_exec_error_sym_mha": 78.579,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 80.92,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 62.21,
+            "z_symmetry_retention_primary_pct": 62.3,
+            "z_symmetry_retention_confirm_pct": 62.11,
+            "exec_error_vs_prep_sym_mha": 62.28,
+            "total_error_vs_fci_sym_mha": 62.28,
+            "wave_drift_sym_mha": 12.664,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -7.60197,
+            "e_raw_confirm_ha": -7.598888,
+            "e_raw_combined_ha": -7.600429,
+            "se_raw_primary_mha": 19.239,
+            "se_raw_confirm_mha": 19.404,
+            "se_raw_mha": 13.656,
+            "exec_error_vs_prep_raw_primary_mha": 275.216,
+            "exec_error_vs_prep_raw_confirm_mha": 278.297,
+            "exec_error_vs_prep_raw_mha": 276.756,
+            "ucb95_exec_error_raw_primary_mha": 312.922,
+            "ucb95_exec_error_raw_confirm_mha": 316.328,
+            "ucb95_exec_error_raw_mha": 303.521,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 276.756,
+            "wave_drift_raw_mha": 3.082,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H4_1.00A",
+            "title": "Linear H4 (1.00 A Spacing)",
+            "geometry": "Linear H4, d(H-H) = 1.00 A",
+            "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/39 SI-QWC Groups)",
+            "active_spatial_orbitals": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "num_qubits": 8,
+            "is_full_hamiltonian": false,
+            "observable_scope": "partial_hamiltonian_subset_observable",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 39,
+            "target_accuracy_mha": 65.0,
+            "identity_constant_ha": -0.331478,
+            "e_ideal_measured_ha": -2.067358,
+            "unmeasured_tail_offset_ha": -0.083629,
+            "e_partial_measured_sym_primary_ha": -1.681368,
+            "e_partial_measured_sym_confirm_ha": -1.306662,
+            "e_partial_measured_sym_combined_ha": -1.495615,
+            "e_partial_measured_raw_combined_ha": -0.806645,
+            "e_rhf_ha": -2.098546,
+            "e_prep_ha": -2.150987,
+            "e_fci_ha": -2.166387,
+            "ansatz_prep_gap_mha": 15.401,
+            "e_sym_primary_ha": -1.764998,
+            "e_sym_confirm_ha": -1.390291,
+            "e_sym_combined_ha": -1.579244,
+            "se_sym_mha": 47.899,
+            "se_sym_primary_mha": 59.201,
+            "se_sym_confirm_mha": 71.618,
+            "ucb95_exec_error_sym_primary_mha": 502.021,
+            "ucb95_exec_error_sym_confirm_mha": 901.063,
+            "ucb95_exec_error_sym_mha": 665.623,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 679.103,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 23.05,
+            "z_symmetry_retention_primary_pct": 23.24,
+            "z_symmetry_retention_confirm_pct": 22.85,
+            "exec_error_vs_prep_sym_mha": 571.743,
+            "total_error_vs_fci_sym_mha": 587.143,
+            "wave_drift_sym_mha": 374.706,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -0.974274,
+            "e_raw_confirm_ha": -0.806273,
+            "e_raw_combined_ha": -0.890274,
+            "se_raw_primary_mha": 42.391,
+            "se_raw_confirm_mha": 40.241,
+            "se_raw_mha": 29.333,
+            "exec_error_vs_prep_raw_primary_mha": 1176.712,
+            "exec_error_vs_prep_raw_confirm_mha": 1344.714,
+            "exec_error_vs_prep_raw_mha": 1260.713,
+            "ucb95_exec_error_raw_primary_mha": 1259.798,
+            "ucb95_exec_error_raw_confirm_mha": 1423.585,
+            "ucb95_exec_error_raw_mha": 1318.204,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 1276.114,
+            "wave_drift_raw_mha": 168.001,
+            "dual_wave_confirmed_raw": false
+          },
+          {
+            "molecule_id": "H4_1.50A",
+            "title": "Linear H4 (1.50 A Stretched)",
+            "geometry": "Linear H4, d(H-H) = 1.50 A",
+            "basis_and_mapping": "STO-3G CAS(4e,4o) -> 8Q Untapered Jordan-Wigner (Top 5/37 SI-QWC Groups)",
+            "active_spatial_orbitals": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "num_qubits": 8,
+            "is_full_hamiltonian": false,
+            "observable_scope": "partial_hamiltonian_subset_observable",
+            "measured_qwc_groups": 5,
+            "total_qwc_groups": 37,
+            "target_accuracy_mha": 65.0,
+            "identity_constant_ha": -0.920943,
+            "e_ideal_measured_ha": -1.748731,
+            "unmeasured_tail_offset_ha": -0.226116,
+            "e_partial_measured_sym_primary_ha": -1.463192,
+            "e_partial_measured_sym_confirm_ha": -1.498088,
+            "e_partial_measured_sym_combined_ha": -1.480298,
+            "e_partial_measured_raw_combined_ha": -1.093357,
+            "e_rhf_ha": -1.829137,
+            "e_prep_ha": -1.974847,
+            "e_fci_ha": -1.99615,
+            "ansatz_prep_gap_mha": 21.304,
+            "e_sym_primary_ha": -1.689308,
+            "e_sym_confirm_ha": -1.724204,
+            "e_sym_combined_ha": -1.706413,
+            "se_sym_mha": 22.563,
+            "se_sym_primary_mha": 33.228,
+            "se_sym_confirm_mha": 30.451,
+            "ucb95_exec_error_sym_primary_mha": 350.664,
+            "ucb95_exec_error_sym_confirm_mha": 310.326,
+            "ucb95_exec_error_sym_mha": 312.656,
+            "ci95_both_waves_confirmed_sym": false,
+            "ucb_two_look_exec_error_sym_mha": 319.007,
+            "ucb_two_look_target_reached_sym": false,
+            "z_symmetry_retention_pct": 25.88,
+            "z_symmetry_retention_primary_pct": 26.37,
+            "z_symmetry_retention_confirm_pct": 25.39,
+            "exec_error_vs_prep_sym_mha": 268.434,
+            "total_error_vs_fci_sym_mha": 289.737,
+            "wave_drift_sym_mha": 34.896,
+            "dual_wave_confirmed_sym": false,
+            "e_raw_primary_ha": -1.314571,
+            "e_raw_confirm_ha": -1.324374,
+            "e_raw_combined_ha": -1.319472,
+            "se_raw_primary_mha": 27.563,
+            "se_raw_confirm_mha": 27.258,
+            "se_raw_mha": 19.374,
+            "exec_error_vs_prep_raw_primary_mha": 660.276,
+            "exec_error_vs_prep_raw_confirm_mha": 650.473,
+            "exec_error_vs_prep_raw_mha": 655.374,
+            "ucb95_exec_error_raw_primary_mha": 714.298,
+            "ucb95_exec_error_raw_confirm_mha": 703.897,
+            "ucb95_exec_error_raw_mha": 693.347,
+            "ci95_both_waves_confirmed_raw": false,
+            "total_error_vs_fci_raw_mha": 676.678,
+            "wave_drift_raw_mha": 9.804,
+            "dual_wave_confirmed_raw": false
+          }
+        ]
+      }
+    }
+  }
+}
